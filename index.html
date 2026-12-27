@@ -49,6 +49,7 @@
     <a href="#skills" data-i18n="navSkills">Skills</a>
     <a href="#roadmap" data-i18n="navRoadmap">Roadmap</a>
     <a href="#projects" data-i18n="navProjects">Projects</a>
+    <a href="#blog" data-i18n="navBlog">Blog</a>
     <a href="#connect" data-i18n="navConnect">Connect</a>
   </nav>
   <div class="top-right">
@@ -137,21 +138,41 @@
       <div class="filter-row" role="group" aria-label="Project filter">
         <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All</button>
         <button type="button" class="filter-btn" data-filter="live" data-i18n="filterLive">Live</button>
-        <button type="button" class="filter-btn" data-filter="progress" data-i18n="filterPractice">Practice</button>
       </div>
     </div>
     <div class="projects" id="projects-grid"></div>
     <p class="note" id="noProjects" data-i18n="noProjects" hidden>No project matches that search.</p>
   </section>
 
-  <section id="connect" class="sec offset-a">
-    <div class="sec-head"><span class="no" data-i18n="connNo">05</span><h2 data-i18n="connTitle">Connect</h2></div>
+  <section id="blog" class="sec offset-a">
+    <div class="sec-head"><span class="no" data-i18n="blogNo">05</span><h2 data-i18n="blogTitle">News blog</h2></div>
+    <p class="sec-sub" data-i18n="blogSub"></p>
+    <div class="blog-notice" role="note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><p data-i18n="blogNotice"></p></div>
+    <div class="filter-row news-topics" role="group" aria-label="News topics">
+      <button type="button" class="filter-btn news-topic active" data-topic="top" data-i18n="topicTop">Top stories</button>
+      <button type="button" class="filter-btn news-topic" data-topic="tech" data-i18n="topicTech">Technology</button>
+      <button type="button" class="filter-btn news-topic" data-topic="bd" data-i18n="topicBD">Bangladesh</button>
+      <button type="button" class="filter-btn news-topic" data-topic="biz" data-i18n="topicBiz">Business</button>
+      <button type="button" class="filter-btn news-topic" data-topic="edu" data-i18n="topicEdu">Education</button>
+      <button type="button" class="filter-btn news-topic" data-topic="sport" data-i18n="topicSport">Sports</button>
+    </div>
+    <form class="news-search" id="newsSearchForm">
+      <label class="searchbox"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input type="search" id="newsSearch" data-i18n-ph="newsSearchPh" placeholder="Search news…" autocomplete="off"></label>
+      <button class="btn btn-primary" type="submit"><span data-i18n="newsSearchBtn">Search</span></button>
+    </form>
+    <p class="note" id="newsStatus" aria-live="polite"></p>
+    <div class="news-grid" id="news-grid"></div>
+    <p class="note" data-i18n="blogCredit"></p>
+  </section>
+
+  <section id="connect" class="sec offset-b">
+    <div class="sec-head"><span class="no" data-i18n="connNo">06</span><h2 data-i18n="connTitle">Connect</h2></div>
     <p class="sec-sub" data-i18n="connSub">One handle on every platform: @MehediQbit.</p>
     <div class="social-grid" id="social-grid"></div>
   </section>
 
   <section id="faq" class="sec offset-b">
-    <div class="sec-head"><span class="no" data-i18n="faqNo">06</span><h2 data-i18n="faqTitle">Common questions</h2></div>
+    <div class="sec-head"><span class="no" data-i18n="faqNo">07</span><h2 data-i18n="faqTitle">Common questions</h2></div>
     <p class="sec-sub" data-i18n="faqSub">Quick answers, honestly.</p>
     <div class="faq-list" id="faq-list"></div>
   </section>
@@ -184,10 +205,24 @@
 <nav class="mobile-nav" aria-label="Sections">
   <a href="#about"><i class="fa-solid fa-user" aria-hidden="true"></i><span data-i18n="navAbout">About</span></a>
   <a href="#skills"><i class="fa-solid fa-code" aria-hidden="true"></i><span data-i18n="navSkills">Skills</span></a>
-  <a href="#roadmap"><i class="fa-solid fa-route" aria-hidden="true"></i><span data-i18n="navRoadmap">Roadmap</span></a>
+  <a href="#blog"><i class="fa-solid fa-newspaper" aria-hidden="true"></i><span data-i18n="navBlog">Blog</span></a>
   <a href="#projects"><i class="fa-solid fa-folder-open" aria-hidden="true"></i><span data-i18n="navProjects">Projects</span></a>
   <a href="#connect"><i class="fa-solid fa-at" aria-hidden="true"></i><span data-i18n="navConnect">Connect</span></a>
 </nav>
+<div class="reader-backdrop" id="readerBackdrop" hidden>
+  <article class="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <button type="button" class="reader-close" id="readerClose" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <p class="reader-source"><span class="pill pill-next" data-i18n="newsExternal">External publisher</span> <b id="readerSource"></b> <span id="readerTime"></span></p>
+    <h3 id="readerTitle"></h3>
+    <img id="readerImg" alt="" hidden>
+    <p id="readerBody"></p>
+    <div class="blog-notice"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><p data-i18n="blogNotice"></p></div>
+    <div class="copyrow">
+      <a class="btn btn-primary" id="readerLink" href="#" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i><span data-i18n="newsFull">Read the full story at the publisher</span></a>
+      <button class="btn btn-ghost" id="readerShare" type="button"><i class="fa-solid fa-share-nodes"></i><span data-i18n="newsShare">Share</span></button>
+    </div>
+  </article>
+</div>
 <button type="button" class="back-top" id="backTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="config.js"></script>

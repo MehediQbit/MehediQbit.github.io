@@ -261,7 +261,7 @@
       var el=document.getElementById(id); if(el) spy.observe(el);
     });
   }
-  renderFaq(); updateDynamicLabels(); animateBars(); loadNews(false);
+  renderFaq(); updateDynamicLabels(); animateBars();
 
   /* ---- News blog: Google News RSS, clearly attributed, never Mehedi's writing ---- */
   var newsTopic="top", newsQuery="", newsItems=[], newsLoadedFor="";
@@ -316,9 +316,6 @@
     // Race several free routes in parallel — whichever answers first wins,
     // so one slow/blocked proxy can never leave the section loading forever.
     var attempts=[];
-    attempts.push(fetchTimeout("https://api.allorigins.win/raw?url="+encodeURIComponent(feed),8000)
-      .then(function(r){ if(!r.ok) throw new Error("proxy"); return r.text(); })
-      .then(function(txt){ var items=parseRss(txt); if(!items.length) throw new Error("empty"); return items; }));
     attempts.push(fetchTimeout("https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(feed),8000)
       .then(function(r){ if(!r.ok) throw new Error("proxy2"); return r.text(); })
       .then(function(txt){ var items=parseRss(txt); if(!items.length) throw new Error("empty"); return items; }));
@@ -453,4 +450,5 @@
     if(navigator.share) navigator.share({title:readerItem.title,url:readerItem.link}).catch(function(){});
     else if(navigator.clipboard) navigator.clipboard.writeText(readerItem.link).then(function(){toast(dict().linkCopied);});
   });
+  loadNews(false);
 })();

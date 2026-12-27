@@ -303,36 +303,49 @@
     });
     return out;
   }
+  function fetchTimeout(url,ms){
+    return new Promise(function(resolve,reject){
+      var ctrl=("AbortController" in window)?new AbortController():null;
+      var timer=setTimeout(function(){ if(ctrl) ctrl.abort(); reject(new Error("timeout")); },ms||7000);
+      fetch(url,ctrl?{signal:ctrl.signal}:undefined).then(function(r){
+        clearTimeout(timer); resolve(r);
+      }).catch(function(e){ clearTimeout(timer); reject(e); });
+    });
+  }
   function fetchNews(feed){
-    // 1) Google News RSS through a CORS proxy  2) rss2json  3) GDELT
-    return fetch("https://api.allorigins.win/raw?url="+encodeURIComponent(feed))
+    // Race several free routes in parallel — whichever answers first wins,
+    // so one slow/blocked proxy can never leave the section loading forever.
+    var attempts=[];
+    attempts.push(fetchTimeout("https://api.allorigins.win/raw?url="+encodeURIComponent(feed),8000)
       .then(function(r){ if(!r.ok) throw new Error("proxy"); return r.text(); })
-      .then(function(txt){ var items=parseRss(txt); if(!items.length) throw new Error("empty"); return items; })
-      .catch(function(){
-        return fetch("https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(feed))
-          .then(function(r){ if(!r.ok) throw new Error("rss2json"); return r.json(); })
-          .then(function(j){
-            if(!j.items||!j.items.length) throw new Error("empty");
-            return j.items.map(function(it){
-              var src=""; var m=/ - ([^-]+)$/.exec(it.title||""); if(m) src=m[1].trim();
-              return {title:cleanTitle(it.title,src),link:it.link,source:src,
-                date:it.pubDate,desc:stripHtml(it.description),img:it.thumbnail||""};
-            });
-          });
-      })
-      .catch(function(){
-        var q=newsQuery||(TOPIC_Q.en[newsTopic]||"Bangladesh");
-        var url="https://api.gdeltproject.org/api/v2/doc/doc?query="+encodeURIComponent(q+" sourcecountry:BD")+
-          "&mode=ArtList&maxrecords=24&format=json&sort=datedesc";
-        return fetch(url).then(function(r){ if(!r.ok) throw new Error("gdelt"); return r.json(); })
-          .then(function(j){
-            if(!j.articles||!j.articles.length) throw new Error("empty");
-            return j.articles.map(function(a){
-              return {title:a.title||"",link:a.url||"",source:a.domain||"",date:a.seendate||"",
-                desc:"",img:a.socialimage||""};
-            });
-          });
-      });
+      .then(function(txt){ var items=parseRss(txt); if(!items.length) throw new Error("empty"); return items; }));
+    attempts.push(fetchTimeout("https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(feed),8000)
+      .then(function(r){ if(!r.ok) throw new Error("proxy2"); return r.text(); })
+      .then(function(txt){ var items=parseRss(txt); if(!items.length) throw new Error("empty"); return items; }));
+    attempts.push(fetchTimeout("https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(feed),8000)
+      .then(function(r){ if(!r.ok) throw new Error("rss2json"); return r.json(); })
+      .then(function(j){
+        if(!j.items||!j.items.length) throw new Error("empty");
+        return j.items.map(function(it){
+          var src=""; var m=/ - ([^-]+)$/.exec(it.title||""); if(m) src=m[1].trim();
+          return {title:cleanTitle(it.title,src),link:it.link,source:src,
+            date:it.pubDate,desc:stripHtml(it.description),img:it.thumbnail||""};
+        });
+      }));
+    var q=newsQuery||(TOPIC_Q.en[newsTopic]||"Bangladesh");
+    var gdeltQ=q+" sourcecountry:BD"+(lang==="bn"?" sourcelang:bengali":"");
+    attempts.push(fetchTimeout("https://api.gdeltproject.org/api/v2/doc/doc?query="+encodeURIComponent(gdeltQ)+
+        "&mode=ArtList&maxrecords=24&format=json&sort=datedesc",8000)
+      .then(function(r){ if(!r.ok) throw new Error("gdelt"); return r.json(); })
+      .then(function(j){
+        if(!j.articles||!j.articles.length) throw new Error("empty");
+        return j.articles.map(function(a){
+          return {title:a.title||"",link:a.url||"",source:a.domain||"",date:a.seendate||"",
+            desc:"",img:a.socialimage||""};
+        });
+      }));
+    if(Promise.any) return Promise.any(attempts);
+    return attempts[0];
   }
   function renderNews(){
     var g=document.getElementById("news-grid"); if(!g) return;
@@ -356,15 +369,19 @@
     document.querySelectorAll(".news-topic").forEach(function(b){
       b.classList.toggle("active",!newsQuery&&b.getAttribute("data-topic")===newsTopic);
     });
+    var cached=null;
+    try{ cached=JSON.parse(localStorage.getItem("mq-news-cache-"+key)||"null"); }catch(e){}
+    if(cached&&cached.length){ newsItems=cached; renderNews(); }
+    else if(g) g.innerHTML='<div class="news-skel"></div><div class="news-skel"></div><div class="news-skel"></div>';
     if(status) status.textContent=d.newsLoading;
-    if(g) g.innerHTML='<div class="news-skel"></div><div class="news-skel"></div><div class="news-skel"></div>';
     fetchNews(newsFeedUrl()).then(function(items){
       newsItems=items; newsLoadedFor=key;
+      try{ localStorage.setItem("mq-news-cache-"+key,JSON.stringify(items.slice(0,18))); }catch(e){}
       if(status) status.textContent=d.newsUpdated+": "+new Date().toLocaleTimeString(lang==="bn"?"bn-BD":"en-GB",{hour:"numeric",minute:"2-digit"});
       renderNews();
     }).catch(function(){
       if(status) status.innerHTML=esc(d.newsError)+' <button type="button" class="filter-btn" id="newsRetry">'+esc(d.newsRetry)+'</button>';
-      if(g) g.innerHTML="";
+      if(g&&!newsItems.length) g.innerHTML="";
       var rb=document.getElementById("newsRetry");
       if(rb) rb.addEventListener("click",function(){ loadNews(true); });
     });

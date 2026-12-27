@@ -331,3 +331,9 @@ html[data-theme="dark"] .blog-notice i{color:#fcd34d}
 @media(min-width:700px){.reader-backdrop{place-items:center;padding:20px}.reader{border-radius:6px 26px 26px 26px}}
 @media(max-width:860px){.news-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.news-skel{animation:none}}
+
+/* Search box height fix: never stretch into an oval */
+.searchbox{height:54px;flex:1 1 220px;align-self:center}
+.proj-tools{flex-direction:row}
+.news-skel{height:120px}
+@media(max-width:860px){.searchbox{flex:1 1 auto;width:100%}.news-search .btn{flex:0 0 auto}}

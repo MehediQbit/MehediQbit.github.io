@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -30,11 +30,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("mq-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Mehedi Hasan","alternateName":"MehediQbit","url":"https://devmehedi.pro.bd/","image":"https://devmehedi.pro.bd/logo.png","jobTitle":"Aspiring Web & App Developer","knowsAbout":["HTML","CSS","JavaScript","Web Development"],"address":{"@type":"PostalAddress","addressCountry":"BD"},"sameAs":["https://github.com/MehediQbit","https://www.facebook.com/MehediQbit","https://www.instagram.com/MehediQbit","https://www.threads.net/@MehediQbit","https://x.com/MehediQbit","https://www.youtube.com/@MehediQbit","https://t.me/MehediQbit","https://whatsapp.com/channel/0029Vb95B8R2ER6h6YSxii3x"]}
 </script>
 </head>
 <body>
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
 <a class="skip" href="#about" data-i18n="skip">Skip to content</a>
 <div class="rail" aria-hidden="true"><span>@MehediQbit · @MehediQbit · @MehediQbit</span></div>
 <header class="topbar">
@@ -51,6 +53,7 @@
   </nav>
   <div class="top-right">
     <span class="status"><span class="dot"></span><span data-i18n="status">Learning &amp; building</span></span>
+    <button type="button" class="theme-btn" id="themeBtn" aria-label="Dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
     <div class="lang-toggle" role="group" aria-label="Language / ভাষা">
       <button type="button" id="btn-bn" data-setlang="bn">বাংলা</button>
       <button type="button" id="btn-en" data-setlang="en">EN</button>
@@ -78,6 +81,7 @@
         <a class="btn btn-primary" href="#projects"><i class="fa-solid fa-folder-open"></i><span data-i18n="ctaProjects">See my projects</span></a>
         <a class="btn btn-ghost" href="#connect"><i class="fa-solid fa-at"></i><span data-i18n="ctaFollow">Follow @MehediQbit</span></a>
         <a class="btn btn-ghost" href="mailto:hello@devmehedi.pro.bd"><i class="fa-regular fa-envelope"></i><span data-i18n="ctaEmail">Email me</span></a>
+        <button class="btn btn-ghost" id="shareBtn" type="button"><i class="fa-solid fa-share-nodes"></i><span data-i18n="share">Share this site</span></button>
       </div>
     </div>
   </section>
@@ -128,7 +132,16 @@
   <section id="projects" class="sec offset-b">
     <div class="sec-head"><span class="no" data-i18n="projNo">04</span><h2 data-i18n="projTitle">Projects</h2></div>
     <p class="sec-sub" data-i18n="projSub"></p>
+    <div class="proj-tools">
+      <label class="searchbox"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input type="search" id="projSearch" data-i18n-ph="searchPh" placeholder="Search projects…" autocomplete="off"></label>
+      <div class="filter-row" role="group" aria-label="Project filter">
+        <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All</button>
+        <button type="button" class="filter-btn" data-filter="live" data-i18n="filterLive">Live</button>
+        <button type="button" class="filter-btn" data-filter="progress" data-i18n="filterPractice">Practice</button>
+      </div>
+    </div>
     <div class="projects" id="projects-grid"></div>
+    <p class="note" id="noProjects" data-i18n="noProjects" hidden>No project matches that search.</p>
   </section>
 
   <section id="connect" class="sec offset-a">
@@ -137,21 +150,35 @@
     <div class="social-grid" id="social-grid"></div>
   </section>
 
+  <section id="faq" class="sec offset-b">
+    <div class="sec-head"><span class="no" data-i18n="faqNo">06</span><h2 data-i18n="faqTitle">Common questions</h2></div>
+    <p class="sec-sub" data-i18n="faqSub">Quick answers, honestly.</p>
+    <div class="faq-list" id="faq-list"></div>
+  </section>
+
   <section class="contact">
     <img class="contact-logo" src="logo.png" alt="MehediQbit logo" width="72" height="72">
     <h2 data-i18n="contactTitle"></h2>
     <p data-i18n="contactP"></p>
     <div class="email"><a href="mailto:hello@devmehedi.pro.bd">hello@devmehedi.pro.bd</a></div>
+    <form class="msg-form" id="msgForm">
+      <label><span data-i18n="formName">Your name</span><input type="text" id="formName" autocomplete="name"></label>
+      <label><span data-i18n="formMsg">Your message</span><textarea id="formMsg" rows="4"></textarea></label>
+      <button class="btn btn-primary" type="submit"><i class="fa-regular fa-paper-plane"></i><span data-i18n="formSend">Send by email</span></button>
+      <p class="note" data-i18n="formHint"></p>
+    </form>
     <div class="copyrow">
       <button class="btn btn-primary" id="copyBtn" type="button"><i class="fa-regular fa-copy"></i><span id="copyLabel" data-i18n="copy">Copy email</span></button>
       <a class="btn btn-ghost" href="https://www.facebook.com/MehediQbit" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i><span data-i18n="msgFb">Message on Facebook</span></a>
       <a class="btn btn-ghost" href="https://github.com/MehediQbit" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i>GitHub</a>
+      <button class="btn btn-ghost" id="printBtn" type="button"><i class="fa-solid fa-print"></i><span data-i18n="printBtn">Print / save PDF</span></button>
     </div>
   </section>
   <footer>
     <img class="foot-logo" src="logo.png" alt="MehediQbit logo" width="34" height="34">
     <p>© 2026 Mehedi Hasan · @MehediQbit · devmehedi.pro.bd</p>
     <p data-i18n="footerLine">Learning, building, sharing — one step at a time.</p>
+    <p data-i18n="updated">Last updated: December 2026</p>
   </footer>
 </main>
 <nav class="mobile-nav" aria-label="Sections">
@@ -161,6 +188,8 @@
   <a href="#projects"><i class="fa-solid fa-folder-open" aria-hidden="true"></i><span data-i18n="navProjects">Projects</span></a>
   <a href="#connect"><i class="fa-solid fa-at" aria-hidden="true"></i><span data-i18n="navConnect">Connect</span></a>
 </nav>
+<button type="button" class="back-top" id="backTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="config.js"></script>
 <script src="script.js"></script>
 </body>

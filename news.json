@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:33:49+06:00",
+  "updated": "2026-12-27T14:33:09+06:00",
   "feeds": {
     "bn": {
       "top": [
@@ -380,10 +380,18 @@
       ],
       "edu": [
         {
-          "title": "শিক্ষকদের বেতন-ভাতা বাড়ানোর আদেশ জারি, কার্যকর জুলাই থেকে",
+          "title": "শিল্প ও কর্মসংস্থানের সঙ্গে শিক্ষার সংযোগ ঘটাতে চায় সরকার : শিক্ষামন্ত্রী",
+          "link": "https://www.dainikshiksha.com/bn/news/government-aims-to-link-education-with-industry-and-employment-education-minister-394875",
+          "source": "দৈনিক শিক্ষা",
+          "date": "2026-12-27T14:33:09+06:00",
+          "desc": "চট্টগ্রামে সমাবর্তনে শিক্ষামন্ত্রী কারিগরি শিক্ষা ও শিল্প-শিক্ষা অংশীদারত্ব বাড়ানোর কথা বলেছেন।",
+          "img": ""
+        },
+        {
+          "title": "শিক্ষকদের বেতন-ভাতা বাড়ানোর আদেশ জারি, কার্যকর জুলাই থেকে",
           "link": "https://cnbanglatv.com/%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%95%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a7%87%e0%a6%a4%e0%a6%a8-%e0%a6%ad%e0%a6%be%e0%a6%a4%e0%a6%be-%e0%a6%ac%e0%a6%be%e0%a6%a1%e0%a6%bc/",
           "source": "cnbanglatv.com",
-          "date": "2026-12-27T13:33:49+06:00",
+          "date": "2026-12-27T14:33:09+06:00",
           "desc": "এমপিওভুক্ত শিক্ষক-কর্মচারীদের বর্ধিত বেতন তিন ধাপে কার্যকর করার আদেশ জারি হয়েছে।",
           "img": ""
         },
@@ -466,14 +474,6 @@
           "link": "https://www.newsbdc.com/education/mxsj04imi1",
           "source": "BDC",
           "title": "শিক্ষাপ্রতিষ্ঠানে ছুটি কমিয়ে ক্লাসের সময় বাড়ানোর পরিকল্পনা"
-        },
-        {
-          "date": "2026-12-18T00:00:00+06:00",
-          "desc": "সরকারি প্রাথমিক বিদ্যালয়ে ৫০ হাজার সহকারী শিক্ষক নিয়োগের পরিকল্পনা রয়েছে।",
-          "img": "",
-          "link": "https://www.newsbdc.com/education/mxrcvgal2k",
-          "source": "BDC",
-          "title": "প্রাথমিকে ৫০ হাজার সহকারী শিক্ষক নিয়োগের পরিকল্পনা, পদোন্নতি ৩৬ হাজার"
         }
       ],
       "sport": [
@@ -494,15 +494,15 @@
           "img": ""
         },
         {
-          "title": "হৃদয়ের ঝড়ো ৬৫, ব্লুস্টারকে হারিয়ে ফরচুনের টানা দ্বিতীয় জয়",
-          "link": "https://vorernews.com/article/6193",
-          "source": "vorernews.com",
-          "date": "2026-12-27T02:01:00+06:00",
-          "desc": "ডি থ্রি টি-টোয়েন্টিতে হৃদয়ের ঝড়ো ব্যাটিংয়ে টানা দ্বিতীয় জয় পেয়েছে ফরচুন।",
+          "title": "হৃদয়ের ঝড়ো ৬৫, ব্লুস্টারকে হারিয়ে ফরচুনের টানা দ্বিতীয় জয়; ফিরেই চোটের শঙ্কায় নাহিদ",
+          "link": "https://barishalpatrika.com/news/2342/",
+          "source": "barishalpatrika.com",
+          "date": "2026-12-27T14:33:09+06:00",
+          "desc": "ডি থ্রি টি-টোয়েন্টিতে হৃদয়ের ঝড়ো ব্যাটিংয়ে টানা দ্বিতীয় জয় পেয়েছে ফরচুন; নাহিদ রানার চোট নিয়েও শঙ্কা রয়েছে।",
           "img": ""
         },
         {
-          "title": "মালয়েশিয়া অনূর্ধ্ব-১৯ দলকে ৯ উইকেটে হারাল বাংলাদেশ অনূর্ধ্ব-১৭ দল",
+          "title": "মালয়েশিয়া অনূর্ধ্ব-১৯ দলকে ৯ উইকেটে হারাল বাংলাদেশ অনূর্ধ্ব-১৭ দল",
           "link": "https://somajerkantho.com/post/12126/",
           "source": "somajerkantho.com",
           "date": "2026-12-26T00:00:00+06:00",
@@ -510,11 +510,19 @@
           "img": ""
         },
         {
-          "title": "বাংলাদেশ অনূর্ধ্ব-১৭ দল মালয়েশিয়া অনূর্ধ্ব-১৯ দলকে ৯ উইকেটে পরাজিত",
+          "title": "বাংলাদেশ অনূর্ধ্ব-১৭ দল মালয়েশিয়া অনূর্ধ্ব-১৯ দলকে ৯ উইকেটে পরাজিত",
           "link": "https://dacnews24.com/post/12166/",
           "source": "dacnews24.com",
           "date": "2026-12-26T00:00:00+06:00",
           "desc": "মাত্র ৬.১ ওভারে লক্ষ্যে পৌঁছে জয় নিশ্চিত করেছে বাংলাদেশ অনূর্ধ্ব-১৭ দল।",
+          "img": ""
+        },
+        {
+          "title": "হৃদয়ের ঝড়ো ৬৫, ব্লুস্টারকে হারিয়ে ফরচুনের টানা দ্বিতীয় জয়",
+          "link": "https://vorernews.com/article/6193",
+          "source": "vorernews.com",
+          "date": "2026-12-27T02:01:00+06:00",
+          "desc": "ডি থ্রি টি-টোয়েন্টিতে হৃদয়ের ঝড়ো ব্যাটিংয়ে টানা দ্বিতীয় জয় পেয়েছে ফরচুন।",
           "img": ""
         }
       ]
@@ -588,10 +596,18 @@
           "img": ""
         },
         {
+          "title": "Bangladesh: Attacks Hit 12 Banks, Services Return in Phases",
+          "link": "https://recatools.com/news/bangladesh-bank-cyberattacks-12-banks-online-services-phased-restoration-december-2026/",
+          "source": "recatools.com",
+          "date": "2026-12-25T00:00:00+06:00",
+          "desc": "Banks are restoring online services in phases, with full restoration awaiting security clearance.",
+          "img": ""
+        },
+        {
           "title": "Bangladesh's banks shut online services after attacks the central bank calls AI-driven, with about Tk 54 crore taken",
           "link": "https://seedcrypt.app/blog/bangladesh-banks-ai-driven-cyberattacks-14-institutions-54-crore-taka-online-banking",
           "source": "seedcrypt.app",
-          "date": "2026-12-27T13:33:49+06:00",
+          "date": "2026-12-27T14:33:09+06:00",
           "desc": "At least 34 banks suspended or restricted online services after attacks the central bank calls AI-driven.",
           "img": ""
         },
@@ -599,7 +615,7 @@
           "title": "AI world: revolution or doomsday?",
           "link": "https://www.tbsnews.net/features/big-picture/ai-world-revolution-or-doomsday-1642491",
           "source": "tbsnews.net",
-          "date": "2026-12-27T13:33:49+06:00",
+          "date": "2026-12-27T14:33:09+06:00",
           "desc": "The Business Standard examines AI risks after Bangladeshi banks restricted online banking following security alerts.",
           "img": ""
         },
@@ -666,14 +682,6 @@
           "link": "https://www.ainewsbd.net/en/news/family-card-database-25-million-cyberattack-attempts/",
           "source": "AI Newsbd",
           "title": "Family Card database faced 25 million cyberattack attempts, minister says"
-        },
-        {
-          "date": "2026-12-24T00:00:00+06:00",
-          "desc": "The planned platform will offer portals for students, teachers and parents with AI-based assessment.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/digital-learning-platform-40-million-students-ai-assessment/",
-          "source": "AI Newsbd",
-          "title": "Bangladesh plans AI-assisted learning platform for 40 million students"
         }
       ],
       "bd": [
@@ -691,6 +699,14 @@
           "source": "gujaratvarta.com",
           "date": "2026-12-27T00:00:00+06:00",
           "desc": "Law enforcement agencies were ordered into action amid sabotage, blockades and heightened border tension.",
+          "img": ""
+        },
+        {
+          "title": "Hasina's return drive turns deadly",
+          "link": "https://dailynewnation.com/news/880787",
+          "source": "dailynewnation.com",
+          "date": "2026-12-27T14:33:09+06:00",
+          "desc": "Blockades and clashes in Faridpur left one person dead and halted road links to 21 southern districts.",
           "img": ""
         },
         {
@@ -739,24 +755,24 @@
           "title": "Bangladesh in 2026: A year of breathing space, but not yet a breakthrough",
           "link": "https://www.tbsnews.net/thoughts/bangladesh-2026-year-breathing-space-not-yet-breakthrough-1643491",
           "source": "tbsnews.net",
-          "date": "2026-12-27T13:33:49+06:00",
-          "desc": "Remittances and reserves improved in 2026, but growth, banking and revenue remain weak.",
+          "date": "2026-12-27T14:33:09+06:00",
+          "desc": "A year-end review finds stability and record remittances, but weak growth and banking risks remain.",
           "img": ""
         },
         {
-          "title": "Private investment falls to decade low in Bangladesh",
+          "title": "Private investment falls to decade low",
           "link": "https://dossier.themuslim.company/article/private-investment-falls-to-decade-low-in-bangladesh/",
           "source": "dossier.themuslim.company",
           "date": "2026-12-25T09:48:00+06:00",
-          "desc": "Private investment fell to an estimated 21.53 percent of GDP, its lowest level in more than a decade.",
+          "desc": "Private investment fell to an estimated 21.53 percent of GDP, its lowest share in over a decade.",
           "img": ""
         },
         {
           "title": "Is Bangladesh heading towards becoming an economic basket case again?",
           "link": "https://theeasttimes.com/world/is-bangladesh-heading-towards-becoming-an-economic-basket-case-again/1355/",
           "source": "theeasttimes.com",
-          "date": "2026-12-27T13:33:49+06:00",
-          "desc": "A banking crisis, falling investment and rising poverty are weighing on Bangladesh's economy.",
+          "date": "2026-12-27T14:33:09+06:00",
+          "desc": "Banking stress, falling investment and rising poverty are weighing on Bangladesh's economy.",
           "img": ""
         },
         {
@@ -872,7 +888,15 @@
           "link": "https://www.cricbuzz.com/cricket-news/141436/bcb-makes-fitness-tests-mandatory-for-england-test-series-selection-cricbuzzcom",
           "source": "cricbuzz.com",
           "date": "2026-12-26T12:54:26+00:00",
-          "desc": "National cricketers must pass fitness tests to be considered for the two-Test series against England.",
+          "desc": "Bangladesh players must pass fitness tests to be considered for the February Test series against England.",
+          "img": ""
+        },
+        {
+          "title": "Bangladesh Face 216-Run Target to Keep T20I Series Alive",
+          "link": "https://www.bd-report.com/article/details/sports/bangladesh-face-216-run-target-to-keep-t20i-series-alive",
+          "source": "bd-report.com",
+          "date": "2026-12-27T05:12:00+06:00",
+          "desc": "South Africa scored 215 for four, setting Bangladesh 216 to keep the T20I series alive.",
           "img": ""
         },
         {
@@ -887,8 +911,8 @@
           "title": "Bangladesh kick off super four with thrilling 4-wicket win over Sri Lanka",
           "link": "https://www.bd-report.com/article/details/sports/bangladesh-kick-off-super-four-with-thrilling-4-wicket-win-over-sri-lanka",
           "source": "bd-report.com",
-          "date": "2026-12-27T13:33:49+06:00",
-          "desc": "Bangladesh defeated Sri Lanka by four wickets with one ball to spare in the Asia Cup Super Four.",
+          "date": "2026-12-27T14:33:09+06:00",
+          "desc": "Bangladesh chased 169 to beat Sri Lanka by four wickets with one ball to spare.",
           "img": ""
         },
         {
@@ -896,7 +920,7 @@
           "link": "https://www.crictips.ai/2026/12/26/bcb-makes-multiple-fitness-tests-mandatory-for-england-test-series-selection/",
           "source": "crictips.ai",
           "date": "2026-12-26T13:27:19+00:00",
-          "desc": "A two-stage fitness protocol will decide selection for the England Test series.",
+          "desc": "Passing a fitness test will be mandatory for selection in the two-match Test series against England.",
           "img": ""
         },
         {
@@ -954,14 +978,6 @@
           "link": "https://cricket.bd/en/news/taskin-ahmed-2027-odi-world-cup-last-interview-2026",
           "source": "Cricket.bd",
           "title": "2027 could be my last ODI World Cup, says Taskin Ahmed"
-        },
-        {
-          "date": "2026-12-19T00:00:00+06:00",
-          "desc": "The BCB will review Shakib Al Hasan's NOC requests following government directives.",
-          "img": "",
-          "link": "https://cricket.bd/en/news/shakib-noc-review-government-directives-bcb-2026",
-          "source": "Cricket.bd",
-          "title": "BCB to review Shakib's NOC requests in line with government directives"
         }
       ]
     }

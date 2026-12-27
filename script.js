@@ -264,7 +264,7 @@
   renderFaq(); updateDynamicLabels(); animateBars();
 
   /* ---- News blog: Google News RSS, clearly attributed, never Mehedi's writing ---- */
-  var newsTopic="top", newsQuery="", newsItems=[], newsLoadedFor="";
+  var newsTopic="top", newsQuery="", newsItems=[], newsLoadedFor="", newsReq=0;
   try{ var savedTopic=localStorage.getItem("mq-news-topic"); if(savedTopic) newsTopic=savedTopic; }catch(e){}
   var TOPIC_Q={en:{tech:"technology",bd:"Bangladesh",biz:"business",edu:"education",sport:"sports"},
                bn:{tech:"প্রযুক্তি",bd:"বাংলাদেশ",biz:"ব্যবসা",edu:"শিক্ষা",sport:"খেলা"}};
@@ -341,16 +341,7 @@
             desc:"",img:a.socialimage||""};
         });
       }));
-    attempts.push(fetchTimeout("https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=18",8000)
-      .then(function(r){ if(!r.ok) throw new Error("hn"); return r.json(); })
-      .then(function(j){
-        if(!j.hits||!j.hits.length) throw new Error("empty");
-        return j.hits.filter(function(h){return h.title&&h.url;}).map(function(h){
-          var host=""; try{ host=new URL(h.url).hostname.replace(/^www\./,""); }catch(e){}
-          return {title:h.title,link:h.url,source:host||"Hacker News",date:h.created_at||"",desc:"",img:""};
-        });
-      }));
-    // attempts: [codetabs, rss2json, gdelt, hackernews]
+    // attempts: [codetabs, rss2json, gdelt]
     // Google News routes race first; generic fallbacks only if those fail,
     // so Bengali/topic headlines are not replaced by a generic English feed.
     var googleRoutes=attempts.slice(0,2), rest=attempts.slice(2);
@@ -376,6 +367,7 @@
     });
   }
   function loadNews(force){
+    var myReq=++newsReq;
     var key=lang+"|"+newsTopic+"|"+newsQuery;
     if(!force&&key===newsLoadedFor&&newsItems.length){ renderNews(); return; }
     var status=document.getElementById("newsStatus"), g=document.getElementById("news-grid"), d=dict();
@@ -388,6 +380,7 @@
     else if(g) g.innerHTML='<div class="news-skel"></div><div class="news-skel"></div><div class="news-skel"></div>';
     if(status) status.textContent=d.newsLoading;
     var watchdog=setTimeout(function(){
+      if(myReq!==newsReq) return;
       var st=document.getElementById("newsStatus");
       if(st&&st.textContent===d.newsLoading){
         st.innerHTML=esc(d.newsError)+' <button type="button" class="filter-btn" id="newsRetry">'+esc(d.newsRetry)+'</button>';
@@ -396,12 +389,14 @@
       }
     },12000);
     fetchNews(newsFeedUrl()).then(function(items){
+      if(myReq!==newsReq) return;
       clearTimeout(watchdog);
       newsItems=items; newsLoadedFor=key;
       try{ localStorage.setItem("mq-news-cache-"+key,JSON.stringify(items.slice(0,18))); }catch(e){}
       if(status) status.textContent=d.newsUpdated+": "+new Date().toLocaleTimeString(lang==="bn"?"bn-BD":"en-GB",{hour:"numeric",minute:"2-digit"});
       renderNews();
     }).catch(function(){
+      if(myReq!==newsReq) return;
       clearTimeout(watchdog);
       if(status) status.innerHTML=esc(d.newsError)+' <button type="button" class="filter-btn" id="newsRetry">'+esc(d.newsRetry)+'</button>';
       if(g&&!newsItems.length) g.innerHTML="";

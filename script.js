@@ -350,8 +350,15 @@
           return {title:h.title,link:h.url,source:host||"Hacker News",date:h.created_at||"",desc:"",img:""};
         });
       }));
-    if(Promise.any) return Promise.any(attempts);
-    return attempts[0];
+    // attempts: [codetabs, rss2json, gdelt, hackernews]
+    // Google News routes race first; generic fallbacks only if those fail,
+    // so Bengali/topic headlines are not replaced by a generic English feed.
+    var googleRoutes=attempts.slice(0,2), rest=attempts.slice(2);
+    function race(list){
+      if(Promise.any) return Promise.any(list);
+      return list[0];
+    }
+    return race(googleRoutes).catch(function(){ return race(rest); });
   }
   function renderNews(){
     var g=document.getElementById("news-grid"); if(!g) return;

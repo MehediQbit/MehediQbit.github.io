@@ -329,27 +329,21 @@
             date:it.pubDate,desc:stripHtml(it.description),img:it.thumbnail||""};
         });
       }));
-    var q=newsQuery||(TOPIC_Q.en[newsTopic]||"Bangladesh");
-    var gdeltQ=q+" sourcecountry:BD";
-    attempts.push(fetchTimeout("https://api.gdeltproject.org/api/v2/doc/doc?query="+encodeURIComponent(gdeltQ)+
-        "&mode=ArtList&maxrecords=24&format=json&sort=datedesc",8000)
-      .then(function(r){ if(!r.ok) throw new Error("gdelt"); return r.json(); })
-      .then(function(j){
-        if(!j.articles||!j.articles.length) throw new Error("empty");
-        return j.articles.map(function(a){
-          return {title:a.title||"",link:a.url||"",source:a.domain||"",date:a.seendate||"",
-            desc:"",img:a.socialimage||""};
-        });
-      }));
-    // attempts: [codetabs, rss2json, gdelt]
+    attempts.push(fetchTimeout("https://api.allorigins.win/get?url="+encodeURIComponent(feed),8000)
+      .then(function(r){ if(!r.ok) throw new Error("ao"); return r.json(); })
+      .then(function(j){ var items=parseRss(j.contents||""); if(!items.length) throw new Error("empty"); return items; }));
+    attempts.push(fetchTimeout("https://corsproxy.io/?url="+encodeURIComponent(feed),8000)
+      .then(function(r){ if(!r.ok) throw new Error("cp"); return r.text(); })
+      .then(function(txt){ var items=parseRss(txt); if(!items.length) throw new Error("empty"); return items; }));
+    // attempts: Google News via codetabs, rss2json, allorigins-get, corsproxy
     // Google News routes race first; generic fallbacks only if those fail,
     // so Bengali/topic headlines are not replaced by a generic English feed.
-    var googleRoutes=attempts.slice(0,2), rest=attempts.slice(2);
+    var googleRoutes=attempts, rest=[];
     function race(list){
       if(Promise.any) return Promise.any(list);
       return list[0];
     }
-    return race(googleRoutes).catch(function(){ return race(rest); });
+    return race(googleRoutes);
   }
   function renderNews(){
     var g=document.getElementById("news-grid"); if(!g) return;
@@ -375,7 +369,7 @@
       b.classList.toggle("active",!newsQuery&&b.getAttribute("data-topic")===newsTopic);
     });
     var cached=null;
-    try{ cached=JSON.parse(localStorage.getItem("mq-news-cache-"+key)||"null"); }catch(e){}
+    try{ cached=JSON.parse(localStorage.getItem("mq-news-cache-v2-"+key)||"null"); }catch(e){}
     if(cached&&cached.length){ newsItems=cached; renderNews(); }
     else if(g) g.innerHTML='<div class="news-skel"></div><div class="news-skel"></div><div class="news-skel"></div>';
     if(status) status.textContent=d.newsLoading;
@@ -392,14 +386,14 @@
       if(myReq!==newsReq) return;
       clearTimeout(watchdog);
       newsItems=items; newsLoadedFor=key;
-      try{ localStorage.setItem("mq-news-cache-"+key,JSON.stringify(items.slice(0,18))); }catch(e){}
+      try{ localStorage.setItem("mq-news-cache-v2-"+key,JSON.stringify(items.slice(0,18))); }catch(e){}
       if(status) status.textContent=d.newsUpdated+": "+new Date().toLocaleTimeString(lang==="bn"?"bn-BD":"en-GB",{hour:"numeric",minute:"2-digit"});
       renderNews();
     }).catch(function(){
       if(myReq!==newsReq) return;
       clearTimeout(watchdog);
       if(status) status.innerHTML=esc(d.newsError)+' <button type="button" class="filter-btn" id="newsRetry">'+esc(d.newsRetry)+'</button>';
-      if(g&&!newsItems.length) g.innerHTML="";
+      if(g) g.innerHTML=""; newsItems=[];
       var rb=document.getElementById("newsRetry");
       if(rb) rb.addEventListener("click",function(){ loadNews(true); });
     });

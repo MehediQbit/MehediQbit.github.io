@@ -11,7 +11,7 @@ Personal portfolio of Mehedi Hasan — an Accounting (Honours) student from Bang
 - **Bilingual, fully separated** — a বাংলা | EN toggle in the top bar switches *every* visible string. No mixed-language sentences. The choice is saved (`localStorage` key `mq-lang`); first visit follows the browser language. All strings live in `config.js` (`I18N` + per-item `en`/`bn` fields).
 - **Stylish fonts** — English: Space Grotesk (headings) + Inter (body). Bengali: Hind Siliguri (body/UI) + Noto Serif Bengali (headings). Code: JetBrains Mono.
 - **Unique design** — light, eye-friendly palette: warm paper background (`#f7f5f0`), white cards, near-black text (`#182230`), with the MQ logo colours darkened for readability — dark teal `#0b6b5e` and burnt orange `#b44a12`. Every body text is at least 4.5:1 contrast, base font 17px / 1.75 line-height, so nothing strains the eyes. Still unique: vertical `@MehediQbit` handle rail, oversized outlined MQ watermark, CSS MQ monogram mark, scrolling marquee strip, asymmetric section offsets and offset-corner cards. Not a generic template.
-- **Logo use** — the supplied MQ logo (`logo.png`) is the brand logo only: top-bar brand mark, favicon / apple-touch icon, contact & footer mark, and the OG image. It is **not** used as a personal photo or profile picture anywhere; there is no portrait element on the site.
+- **Logo use** — the supplied MQ logo (`logo.png`) is the brand logo only: top-bar brand mark, contact & footer mark, and the OG image. The favicon / apple-touch icon is `favicon.png` (64×64 MQ mark). It is **not** used as a personal photo or profile picture anywhere; there is no portrait element on the site.
 - **Fully responsive** — mobile-first, phone / tablet / desktop. On mobile the top bar is a single slim 54px row (32px logo, one-line name with the handle inline, compact বাংলা/EN toggle, no status pill, no wrapping), section navigation moves to a fixed glass bottom nav bar, and the desktop header shrinks further after scrolling 40px. Sections and cards fade/slide in on scroll (`IntersectionObserver`, disabled under `prefers-reduced-motion`).
 - **SEO-ready** — meta description, canonical, Open Graph + Twitter cards, JSON-LD Person schema (with the real WhatsApp Channel link), `sitemap.xml`, `robots.txt`.
 - **Easy to update** — all text and links live in **one file: `config.js`**.
@@ -25,9 +25,9 @@ Personal portfolio of Mehedi Hasan — an Accounting (Honours) student from Bang
 ├── style.css     # All styling
 ├── config.js     # ★ EDIT THIS — profile, bilingual strings, skills, roadmap, projects, socials
 ├── script.js     # Language toggle + rendering, typewriter, tilt, copy-email
-├── logo.png      # MQ brand logo (also favicon / touch icon / OG art)
-├── favicon.png   # 64×64 logo favicon
-├── favicon.svg   # Legacy MH monogram (kept for repo compatibility)
+├── logo.png      # MQ brand logo (top-bar, contact & footer mark / OG art)
+├── favicon.png   # 64×64 MQ favicon / touch icon (used in index.html)
+├── favicon.svg   # MQ favicon, SVG version (same MQ mark)
 ├── og-image.png  # 1200×630 social share image
 ├── robots.txt
 ├── sitemap.xml

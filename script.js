@@ -41,8 +41,8 @@
   }
   function renderProjects(){
     var d=dict(), g=document.getElementById("projects-grid"); if(!g||!CT.projects) return;
-    var pl={live:d.pillLive,progress:d.pillProg,next:d.pillNext};
-    var pc={live:"pill-live",progress:"pill-prog",next:"pill-next"};
+    var pl={live:d.pillLive,progress:d.pillProg,next:d.pillNext,done:d.pillDone};
+    var pc={live:"pill-live",progress:"pill-prog",next:"pill-next",done:"pill-live"};
     g.innerHTML=CT.projects.map(function(p){
       var c=p[lang]||p.en;
       return '<article class="project"><div class="icon" style="color:'+esc(p.color)+'"><i class="'+esc(p.icon)+'"></i></div>'+

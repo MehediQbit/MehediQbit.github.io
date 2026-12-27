@@ -345,6 +345,21 @@
     }
     return race(googleRoutes);
   }
+
+  var localNewsCache=null;
+  function fetchLocalNews(){
+    if(newsQuery) return Promise.resolve(null);
+    var apply=function(data){
+      if(!data||!data.feeds||!data.feeds[lang]) return null;
+      var items=data.feeds[lang][newsTopic];
+      return (items&&items.length)?items:null;
+    };
+    if(localNewsCache) return Promise.resolve(apply(localNewsCache));
+    return fetchTimeout("news.json?h="+Math.floor(Date.now()/3600000),6000)
+      .then(function(r){ if(!r.ok) throw new Error("local"); return r.json(); })
+      .then(function(data){ localNewsCache=data; return apply(data); })
+      .catch(function(){ return null; });
+  }
   function renderNews(){
     var g=document.getElementById("news-grid"); if(!g) return;
     var d=dict();
@@ -382,7 +397,7 @@
         if(rb2) rb2.addEventListener("click",function(){ loadNews(true); });
       }
     },12000);
-    fetchNews(newsFeedUrl()).then(function(items){
+    fetchLocalNews().then(function(items){ return items||fetchNews(newsFeedUrl()); }).then(function(items){
       if(myReq!==newsReq) return;
       clearTimeout(watchdog);
       newsItems=items; newsLoadedFor=key;

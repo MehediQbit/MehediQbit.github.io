@@ -333,7 +333,7 @@
         });
       }));
     var q=newsQuery||(TOPIC_Q.en[newsTopic]||"Bangladesh");
-    var gdeltQ=q+" sourcecountry:BD"+(lang==="bn"?" sourcelang:bengali":"");
+    var gdeltQ=q+" sourcecountry:BD";
     attempts.push(fetchTimeout("https://api.gdeltproject.org/api/v2/doc/doc?query="+encodeURIComponent(gdeltQ)+
         "&mode=ArtList&maxrecords=24&format=json&sort=datedesc",8000)
       .then(function(r){ if(!r.ok) throw new Error("gdelt"); return r.json(); })
@@ -342,6 +342,15 @@
         return j.articles.map(function(a){
           return {title:a.title||"",link:a.url||"",source:a.domain||"",date:a.seendate||"",
             desc:"",img:a.socialimage||""};
+        });
+      }));
+    attempts.push(fetchTimeout("https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=18",8000)
+      .then(function(r){ if(!r.ok) throw new Error("hn"); return r.json(); })
+      .then(function(j){
+        if(!j.hits||!j.hits.length) throw new Error("empty");
+        return j.hits.filter(function(h){return h.title&&h.url;}).map(function(h){
+          var host=""; try{ host=new URL(h.url).hostname.replace(/^www\./,""); }catch(e){}
+          return {title:h.title,link:h.url,source:host||"Hacker News",date:h.created_at||"",desc:"",img:""};
         });
       }));
     if(Promise.any) return Promise.any(attempts);
@@ -374,12 +383,22 @@
     if(cached&&cached.length){ newsItems=cached; renderNews(); }
     else if(g) g.innerHTML='<div class="news-skel"></div><div class="news-skel"></div><div class="news-skel"></div>';
     if(status) status.textContent=d.newsLoading;
+    var watchdog=setTimeout(function(){
+      var st=document.getElementById("newsStatus");
+      if(st&&st.textContent===d.newsLoading){
+        st.innerHTML=esc(d.newsError)+' <button type="button" class="filter-btn" id="newsRetry">'+esc(d.newsRetry)+'</button>';
+        var rb2=document.getElementById("newsRetry");
+        if(rb2) rb2.addEventListener("click",function(){ loadNews(true); });
+      }
+    },12000);
     fetchNews(newsFeedUrl()).then(function(items){
+      clearTimeout(watchdog);
       newsItems=items; newsLoadedFor=key;
       try{ localStorage.setItem("mq-news-cache-"+key,JSON.stringify(items.slice(0,18))); }catch(e){}
       if(status) status.textContent=d.newsUpdated+": "+new Date().toLocaleTimeString(lang==="bn"?"bn-BD":"en-GB",{hour:"numeric",minute:"2-digit"});
       renderNews();
     }).catch(function(){
+      clearTimeout(watchdog);
       if(status) status.innerHTML=esc(d.newsError)+' <button type="button" class="filter-btn" id="newsRetry">'+esc(d.newsRetry)+'</button>';
       if(g&&!newsItems.length) g.innerHTML="";
       var rb=document.getElementById("newsRetry");

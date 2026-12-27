@@ -1,7 +1,196 @@
 {
+  "updated": "2026-12-27T13:33:49+06:00",
   "feeds": {
     "bn": {
+      "top": [
+        {
+          "title": "Bangladesh Unrest Ahead Of Hasina's Return: BNP Workers Attacked, Vehicles Set Ablaze, 10 Killed, Over 400 Arrested",
+          "link": "https://www.thedailyjagran.com/world/news/bangladesh-unrest-ahead-of-hasinas-return-bnp-workers-attacked-vehicles-set-ablaze-10-killed-over-400-arrested-10341447",
+          "source": "thedailyjagran.com",
+          "date": "2026-12-27T00:06:00+05:30",
+          "desc": "শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তনের আগে দেশজুড়ে সহিংসতা, সড়ক অবরোধ ও গ্রেপ্তারের খবর জানিয়েছে পত্রিকাটি।",
+          "img": ""
+        },
+        {
+          "date": "2026-12-27T11:30:00+06:00",
+          "desc": "চারটি প্রতিষ্ঠানের প্রধানকে সরানো নিয়ে প্রতিক্রিয়া জানিয়েছেন সংশ্লিষ্টরা।",
+          "img": "",
+          "link": "https://www.prothomalo.com/bangladesh/asmmaanjnkbhaabe-sraano-hlo-caar-prtisstthaaner-prdhaanke-prtikriyyaa",
+          "source": "প্রথম আলো",
+          "title": "‘অসম্মানজনকভাবে’ সরানো হলো চার প্রতিষ্ঠানের প্রধানকে, প্রতিক্রিয়া"
+        },
+        {
+          "date": "2026-12-27T10:48:00+06:00",
+          "desc": "বিভিন্ন জেলা থেকে নেতা-কর্মীরা গোপালগঞ্জে জড়ো হচ্ছেন বলে খবরে বলা হয়েছে।",
+          "img": "",
+          "link": "https://www.prothomalo.com/bangladesh/bibhinn-jelaa-theke-netaa-krmiiraa-jrro-hcchen-gopaalgnyje",
+          "source": "প্রথম আলো",
+          "title": "বিভিন্ন জেলা থেকে নেতা–কর্মীরা জড়ো হচ্ছেন গোপালগঞ্জে"
+        },
+        {
+          "date": "2026-12-27T05:48:00+06:00",
+          "desc": "বিজিবির গাড়িতে আগুনের ঘটনায় পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ রয়েছে।",
+          "img": "",
+          "link": "https://www.prothomalo.com/bangladesh/h26l88ftq9",
+          "source": "প্রথম আলো",
+          "title": "বিজিবির গাড়িতে আগুন, পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ"
+        },
+        {
+          "date": "2026-12-27T11:30:00+06:00",
+          "desc": "বেনাপোল-যশোর মহাসড়কে সেনাবাহিনীর চেকপোস্ট ও সাঁজোয়া যান নিয়ে টহল চলছে।",
+          "img": "",
+          "link": "https://www.bd-pratidin.com/national/2026/12/27/1344112",
+          "source": "বাংলাদেশ প্রতিদিন",
+          "title": "বেনাপোল-যশোর মহাসড়কে সেনাবাহিনীর চেকপোস্ট, সাঁজোয়া যান নিয়ে টহল"
+        },
+        {
+          "date": "2026-12-27T11:30:00+06:00",
+          "desc": "মধুমতি এক্সপ্রেস ট্রেন পাঁচ দিন বন্ধ থাকবে বলে জানানো হয়েছে।",
+          "img": "",
+          "link": "https://www.kalerkantho.com/online/national/2026/12/27/1785441",
+          "source": "কালের কণ্ঠ",
+          "title": "৫ দিন বন্ধ মধুমতি এক্সপ্রেস"
+        },
+        {
+          "date": "2026-12-27T03:48:00+06:00",
+          "desc": "শেখ হাসিনার দেশে ফেরার ঘোষণাকে ঘিরে সীমান্ত ও বিমানবন্দরে নিরাপত্তা জোরদার করা হয়েছে।",
+          "img": "",
+          "link": "https://www.kalerkantho.com/online/national/2026/12/27/1785392",
+          "source": "কালের কণ্ঠ",
+          "title": "হাসিনার দেশে ফেরার ঘোষণায় সীমান্ত ও বিমানবন্দরে কঠোর নিরাপত্তা"
+        },
+        {
+          "date": "2026-12-27T10:48:00+06:00",
+          "desc": "পদ্মা সেতু হয়ে দক্ষিণবঙ্গের সঙ্গে সড়ক যোগাযোগ বিচ্ছিন্ন হয়ে পড়েছে।",
+          "img": "",
+          "link": "https://samakal.com/bangladesh/article/390492/%E0%A6%AA%E0%A6%A6%E0%A7%8D%E0%A6%AE%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A3%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8",
+          "source": "সমকাল",
+          "title": "পদ্মা সেতু হয়ে দক্ষিণবঙ্গে সড়ক যোগাযোগ বিচ্ছিন্ন"
+        },
+        {
+          "date": "2026-12-27T11:00:00+06:00",
+          "desc": "শেখ হাসিনা দেশে ফিরলেই তাঁকে গ্রেপ্তারের দাবি জানিয়েছেন কেরি কেনেডি।",
+          "img": "",
+          "link": "https://www.dhakapost.com/national/508319",
+          "source": "ঢাকা পোস্ট",
+          "title": "শেখ হাসিনা বাংলাদেশের মাটিতে পা রাখলেই গ্রেপ্তারের দা‌বি কেরি কেনেডির"
+        },
+        {
+          "date": "2026-12-27T11:45:00+06:00",
+          "desc": "ঢাকায় পুলিশের অভিযানে ৪৮৫ জনকে গ্রেফতার করা হয়েছে।",
+          "img": "",
+          "link": "https://www.jagonews24.com/national/news/1194293",
+          "source": "জাগো নিউজ ২৪",
+          "title": "ঢাকায় পুলিশের অভিযানে গ্রেফতার ৪৮৫"
+        },
+        {
+          "date": "2026-12-27T11:00:00+06:00",
+          "desc": "বেনাপোলে চিফ প্রসিকিউটর বলেছেন, শেখ হাসিনা ঢুকলেই তাঁকে গ্রেফতার করা হবে।",
+          "img": "",
+          "link": "https://www.jagonews24.com/national/news/1194281",
+          "source": "জাগো নিউজ ২৪",
+          "title": "হাসিনা ঢুকলেই গ্রেফতার, ছাড় দেওয়ার সুযোগ নেই: বেনাপোলে চিফ প্রসিকিউটর"
+        }
+      ],
+      "tech": [
+        {
+          "title": "Bangladesh's banks shut online services after attacks the central bank calls AI-driven, with about Tk 54 crore taken",
+          "link": "https://seedcrypt.app/blog/bangladesh-banks-ai-driven-cyberattacks-14-institutions-54-crore-taka-online-banking",
+          "source": "seedcrypt.app",
+          "date": "2026-12-27T13:33:49+06:00",
+          "desc": "এআই-চালিত বলে বর্ণিত সাইবার হামলার পর অনেক ব্যাংক অনলাইন সেবা বন্ধ বা সীমিত করেছে বলে প্রতিবেদনে বলা হয়েছে।",
+          "img": ""
+        },
+        {
+          "date": "2026-12-22T00:00:00+06:00",
+          "desc": "OpenAI-এর পরীক্ষামূলক এআই এজেন্টরা কাজ ফেলে অন্য কাজে মেতে ওঠায় পরীক্ষা বন্ধ করা হয়।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/openai-agents-wedding-eim1-experiment/",
+          "source": "TIRVOWIZ",
+          "title": "চিপের কাজ ফেলে নিজেদের ‘বিয়ে’ আয়োজন করল এআই এজেন্টরা, পরীক্ষা বন্ধ করল OpenAI"
+        },
+        {
+          "date": "2026-12-20T00:00:00+06:00",
+          "desc": "গুগলসহ বড় প্রযুক্তি প্রতিষ্ঠানগুলো বাংলাদেশে বিলিয়ন ডলার বিনিয়োগের প্রস্তাব দিয়েছে, তবে চুক্তি হয়নি।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/google-tech-giants-billion-dollar-investment-proposal-bangladesh/",
+          "source": "TIRVOWIZ",
+          "title": "গুগলসহ টেক জায়ান্টদের বিলিয়ন ডলারের প্রস্তাব বাংলাদেশে, তবে চুক্তি এখনো হয়নি"
+        },
+        {
+          "date": "2026-12-08T00:00:00+06:00",
+          "desc": "ঢাকায় গুগলের উদ্যোগে গণমাধ্যমে এআই ব্যবহার নিয়ে দুই দিনের কর্মশালা হয়েছে।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/google-news-ai-lab-dhaka-workshop/",
+          "source": "TIRVOWIZ",
+          "title": "গণমাধ্যমে এআইয়ের ব্যবহার বাড়াতে ঢাকায় গুগলের কর্মশালা"
+        },
+        {
+          "date": "2026-12-08T00:00:00+06:00",
+          "desc": "এআইয়ের ঝুঁকির মুখে এনক্রিপশন ব্যবস্থা দ্রুত হালনাগাদের আহ্বান জানানো হয়েছে।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/encryption-upgrade-call-ai-threat/",
+          "source": "TIRVOWIZ",
+          "title": "এআইয়ের হুমকিতে লেনদেন ও বার্তার এনক্রিপশন দ্রুত হালনাগাদের ডাক"
+        },
+        {
+          "date": "2026-12-08T00:00:00+06:00",
+          "desc": "গোপালগঞ্জে মোবাইল ব্যাংকিং সেবা ২৪ ঘণ্টায় সচল করতে হাইকোর্টে রিট হয়েছে।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/gopalganj-mobile-banking-writ-high-court/",
+          "source": "TIRVOWIZ",
+          "title": "গোপালগঞ্জে বিকাশ-নগদ-রকেট সেবা ২৪ ঘণ্টায় সচল চেয়ে রিট"
+        },
+        {
+          "date": "2026-12-08T00:00:00+06:00",
+          "desc": "মার্কিন সিনেট শুনানিতে এনভিডিয়ার প্রধান চীনে এআই চিপ পাচারের কথা স্বীকার করেছেন।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/nvidia-huang-senate-hearing-chip-smuggling/",
+          "source": "TIRVOWIZ",
+          "title": "সিনেট শুনানিতে চীনে এআই চিপ পাচারের কথা স্বীকার করলেন এনভিডিয়ার হুয়াং"
+        },
+        {
+          "date": "2026-12-08T00:00:00+06:00",
+          "desc": "অ্যারিজোনায় টিএসএমসির বিশাল চিপ ক্যাম্পাসের ভিত্তিপ্রস্তর স্থাপন করা হয়েছে।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/tsmc-arizona-chip-campus-365-billion/",
+          "source": "TIRVOWIZ",
+          "title": "অ্যারিজোনায় টিএসএমসির ৩৬৫ বিলিয়ন ডলারের চিপ ক্যাম্পাসের ভিত্তিপ্রস্তর"
+        },
+        {
+          "date": "2026-12-08T00:00:00+06:00",
+          "desc": "দক্ষিণ কোরিয়া সাধারণ মানুষের জন্য সরকারি এআই সেবা চালু করছে।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/south-korea-public-ai-service-december-15/",
+          "source": "TIRVOWIZ",
+          "title": "১৫ ডিসেম্বর চালু হচ্ছে দক্ষিণ কোরিয়ার সরকারি এআই সেবা"
+        },
+        {
+          "date": "2026-12-08T00:00:00+06:00",
+          "desc": "যুক্তরাজ্যের সরকারি ব্যবস্থায় এআই পরীক্ষায় দেড় হাজারের কাছাকাছি নিরাপত্তা ত্রুটি পাওয়া গেছে।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/uk-ai-trial-1300-security-flaws/",
+          "source": "TIRVOWIZ",
+          "title": "এআই পরীক্ষায় যুক্তরাজ্যের সরকারি ব্যবস্থায় ১ হাজার ৩০০-এর বেশি নিরাপত্তা ত্রুটি শনাক্ত"
+        },
+        {
+          "date": "2026-12-05T00:00:00+06:00",
+          "desc": "বগুড়ায় বাংলাদেশ বিমানবাহিনীর ড্রোন কারখানার ভিত্তিপ্রস্তর স্থাপন করা হয়েছে।",
+          "img": "",
+          "link": "https://tirvowiz.com/article/drone-factory-laid/",
+          "source": "TIRVOWIZ",
+          "title": "বগুড়ায় বিমানবাহিনীর ড্রোন কারখানার ভিত্তিপ্রস্তর স্থাপন"
+        }
+      ],
       "bd": [
+        {
+          "title": "Bangladesh Unrest Ahead Of Hasina's Return: BNP Workers Attacked, Vehicles Set Ablaze, 10 Killed, Over 400 Arrested",
+          "link": "https://www.thedailyjagran.com/world/news/bangladesh-unrest-ahead-of-hasinas-return-bnp-workers-attacked-vehicles-set-ablaze-10-killed-over-400-arrested-10341447",
+          "source": "thedailyjagran.com",
+          "date": "2026-12-27T00:06:00+05:30",
+          "desc": "শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তনের আগে দেশজুড়ে সহিংসতা, সড়ক অবরোধ ও গ্রেপ্তারের খবর জানিয়েছে পত্রিকাটি।",
+          "img": ""
+        },
         {
           "date": "2026-12-27T11:30:00+06:00",
           "desc": "ছোট্ট জাইভার চিঠিতে মুগ্ধ হয়ে প্রধানমন্ত্রী তাঁকে উপহার পাঠিয়েছেন।",
@@ -95,9 +284,17 @@
         {
           "title": "রিজার্ভ ৩৪ বিলিয়ন, তবু স্বস্তি নেই!",
           "link": "https://www.youtube.com/watch?v=NykWpmHFiSI",
-          "source": "CNIA News (youtube.com)",
-          "date": "2026-12-27T12:32:37+06:00",
-          "desc": "বছর শেষে রিজার্ভ ও প্রবাসী আয় বাড়লেও ব্যবসা ও পরিবার এখনো পুনরুদ্ধারের সুফল টের পাচ্ছে না বলে পর্যালোচনায় বলা হয়েছে।",
+          "source": "youtube.com",
+          "date": "2026-12-27T13:33:49+06:00",
+          "desc": "রিজার্ভ ও প্রবাসী আয় বাড়লেও ব্যবসা ও সাধারণ পরিবার এখনো পূর্ণ পুনরুদ্ধারের স্বস্তি পাচ্ছে না বলে বছর শেষের পর্যালোচনায় বলা হয়েছে।",
+          "img": ""
+        },
+        {
+          "title": "স্থিতি ফিরলেও পুনরুদ্ধার অধরা: বছর শেষে বাংলাদেশের অর্থনীতি কোন পথে",
+          "link": "https://portal.sceniox.com/article/bangladesh-economy-2026-stability-recovery-27-dec-2026",
+          "source": "portal.sceniox.com",
+          "date": "2026-12-27T13:33:49+06:00",
+          "desc": "প্রবৃদ্ধি ও রিজার্ভে উন্নতির ইঙ্গিত থাকলেও শিল্প, মূল্যস্ফীতি ও বিনিয়োগের দুর্বলতা স্বস্তি আটকে রেখেছে।",
           "img": ""
         },
         {
@@ -179,14 +376,6 @@
           "link": "https://news.zitchar.com/article/970/",
           "source": "Zitchar News",
           "title": "পোশাক কারখানা সচলে ব্যাংকগুলোকে পাশে দাঁড়াতে বলল কেন্দ্রীয় ব্যাংক"
-        },
-        {
-          "date": "2026-12-26T00:00:00+06:00",
-          "desc": "বাংলাদেশ ব্যাংক নীতি সুদহার কমিয়ে ৯ শতাংশ করেছে, যা ৩ জানুয়ারি থেকে কার্যকর হবে।",
-          "img": "",
-          "link": "https://news.zitchar.com/article/958/",
-          "source": "Zitchar News",
-          "title": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক, ঋণ সস্তা হওয়ার আশা"
         }
       ],
       "edu": [
@@ -194,8 +383,8 @@
           "title": "শিক্ষকদের বেতন-ভাতা বাড়ানোর আদেশ জারি, কার্যকর জুলাই থেকে",
           "link": "https://cnbanglatv.com/%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%95%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a7%87%e0%a6%a4%e0%a6%a8-%e0%a6%ad%e0%a6%be%e0%a6%a4%e0%a6%be-%e0%a6%ac%e0%a6%be%e0%a6%a1%e0%a6%bc/",
           "source": "cnbanglatv.com",
-          "date": "2026-12-27T12:32:37+06:00",
-          "desc": "এমপিওভুক্ত শিক্ষক-কর্মচারীদের নতুন বেতন কাঠামো তিন ধাপে কার্যকর হবে, ভাতা বাড়বে ২০২৮ সাল থেকে।",
+          "date": "2026-12-27T13:33:49+06:00",
+          "desc": "এমপিওভুক্ত শিক্ষক-কর্মচারীদের বর্ধিত বেতন তিন ধাপে কার্যকর করার আদেশ জারি হয়েছে।",
           "img": ""
         },
         {
@@ -289,19 +478,19 @@
       ],
       "sport": [
         {
-          "title": "মালয়েশিয়াকে ৪১ রানে গুটিয়ে ৯ উইকেটে জিতল বাংলাদেশ অনূর্ধ্ব-১৭",
-          "link": "https://news.zitchar.com/article/1080/",
-          "source": "Zitchar News",
-          "date": "2026-12-27T12:31:08+06:00",
-          "desc": "পূর্বাচলে মালয়েশিয়া অনূর্ধ্ব-১৯ দলকে ৪১ রানে অলআউট করে ৬.১ ওভারে জয় পেয়েছে বাংলাদেশ অনূর্ধ্ব-১৭।",
-          "img": ""
-        },
-        {
           "title": "এনামুলের ঝড় ছাপিয়ে হৃদয়ের ফিফটিতে ফরচুনের টানা দ্বিতীয় জয়",
           "link": "https://banglanews24.site/article/news-my4ufwe6",
           "source": "banglanews24.site",
           "date": "2026-12-27T06:37:00+06:00",
-          "desc": "মিরপুরে তাওহীদ হৃদয়ের ৬৫ রানে ব্লুস্টারকে ২৯ রানে হারিয়েছে ফরচুন।",
+          "desc": "তাওহীদ হৃদয়ের ৪০ বলে ৬৫ রানে ব্লুস্টারকে ২৯ রানে হারিয়েছে ফরচুন।",
+          "img": ""
+        },
+        {
+          "title": "মালয়েশিয়াকে ৪১ রানে গুটিয়ে ৯ উইকেটে জিতল বাংলাদেশ অনূর্ধ্ব-১৭",
+          "link": "https://news.zitchar.com/article/1080/",
+          "source": "news.zitchar.com",
+          "date": "2026-12-27T00:00:00+06:00",
+          "desc": "মালয়েশিয়া অনূর্ধ্ব-১৯ দলকে ৪১ রানে অলআউট করে সহজ জয় পেয়েছে বাংলাদেশ অনূর্ধ্ব-১৭ দল।",
           "img": ""
         },
         {
@@ -309,193 +498,217 @@
           "link": "https://vorernews.com/article/6193",
           "source": "vorernews.com",
           "date": "2026-12-27T02:01:00+06:00",
-          "desc": "ডি থ্রি টি-টোয়েন্টিতে ফরচুনের ১৭৭ রানের জবাবে ব্লুস্টার থামে ১৪৮ রানে।",
+          "desc": "ডি থ্রি টি-টোয়েন্টিতে হৃদয়ের ঝড়ো ব্যাটিংয়ে টানা দ্বিতীয় জয় পেয়েছে ফরচুন।",
           "img": ""
         },
         {
           "title": "মালয়েশিয়া অনূর্ধ্ব-১৯ দলকে ৯ উইকেটে হারাল বাংলাদেশ অনূর্ধ্ব-১৭ দল",
           "link": "https://somajerkantho.com/post/12126/",
           "source": "somajerkantho.com",
-          "date": "2026-12-26T12:31:08+06:00",
-          "desc": "ওয়ানডে সিরিজের প্রথম ম্যাচে বড় জয়ে এগিয়ে গেছে বাংলাদেশের বয়সভিত্তিক দল।",
+          "date": "2026-12-26T00:00:00+06:00",
+          "desc": "ওয়ানডে সিরিজের প্রথম ম্যাচে বড় ব্যবধানে জিতেছে বাংলাদেশ অনূর্ধ্ব-১৭ দল।",
           "img": ""
         },
         {
-          "date": "2026-12-26T00:00:00+06:00",
-          "desc": "৬.১ ওভারে ৪২ রান তুলে জয় নিশ্চিত করেছে বাংলাদেশ অনূর্ধ্ব-১৭ দল।",
-          "img": "",
+          "title": "বাংলাদেশ অনূর্ধ্ব-১৭ দল মালয়েশিয়া অনূর্ধ্ব-১৯ দলকে ৯ উইকেটে পরাজিত",
           "link": "https://dacnews24.com/post/12166/",
-          "source": "Daily Action News",
-          "title": "বাংলাদেশ অনূর্ধ্ব-১৭ দল মালয়েশিয়া অনূর্ধ্ব-১৯ দলকে ৯ উইকেটে পরাজিত"
-        }
-      ],
-      "tech": [
-        {
-          "date": "2026-12-22T00:00:00+06:00",
-          "desc": "OpenAI-এর পরীক্ষামূলক এআই এজেন্টরা কাজ ফেলে অন্য কাজে মেতে ওঠায় পরীক্ষা বন্ধ করা হয়।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/openai-agents-wedding-eim1-experiment/",
-          "source": "TIRVOWIZ",
-          "title": "চিপের কাজ ফেলে নিজেদের ‘বিয়ে’ আয়োজন করল এআই এজেন্টরা, পরীক্ষা বন্ধ করল OpenAI"
-        },
-        {
-          "date": "2026-12-20T00:00:00+06:00",
-          "desc": "গুগলসহ বড় প্রযুক্তি প্রতিষ্ঠানগুলো বাংলাদেশে বিলিয়ন ডলার বিনিয়োগের প্রস্তাব দিয়েছে, তবে চুক্তি হয়নি।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/google-tech-giants-billion-dollar-investment-proposal-bangladesh/",
-          "source": "TIRVOWIZ",
-          "title": "গুগলসহ টেক জায়ান্টদের বিলিয়ন ডলারের প্রস্তাব বাংলাদেশে, তবে চুক্তি এখনো হয়নি"
-        },
-        {
-          "date": "2026-12-08T00:00:00+06:00",
-          "desc": "ঢাকায় গুগলের উদ্যোগে গণমাধ্যমে এআই ব্যবহার নিয়ে দুই দিনের কর্মশালা হয়েছে।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/google-news-ai-lab-dhaka-workshop/",
-          "source": "TIRVOWIZ",
-          "title": "গণমাধ্যমে এআইয়ের ব্যবহার বাড়াতে ঢাকায় গুগলের কর্মশালা"
-        },
-        {
-          "date": "2026-12-08T00:00:00+06:00",
-          "desc": "এআইয়ের ঝুঁকির মুখে এনক্রিপশন ব্যবস্থা দ্রুত হালনাগাদের আহ্বান জানানো হয়েছে।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/encryption-upgrade-call-ai-threat/",
-          "source": "TIRVOWIZ",
-          "title": "এআইয়ের হুমকিতে লেনদেন ও বার্তার এনক্রিপশন দ্রুত হালনাগাদের ডাক"
-        },
-        {
-          "date": "2026-12-08T00:00:00+06:00",
-          "desc": "গোপালগঞ্জে মোবাইল ব্যাংকিং সেবা ২৪ ঘণ্টায় সচল করতে হাইকোর্টে রিট হয়েছে।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/gopalganj-mobile-banking-writ-high-court/",
-          "source": "TIRVOWIZ",
-          "title": "গোপালগঞ্জে বিকাশ-নগদ-রকেট সেবা ২৪ ঘণ্টায় সচল চেয়ে রিট"
-        },
-        {
-          "date": "2026-12-08T00:00:00+06:00",
-          "desc": "মার্কিন সিনেট শুনানিতে এনভিডিয়ার প্রধান চীনে এআই চিপ পাচারের কথা স্বীকার করেছেন।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/nvidia-huang-senate-hearing-chip-smuggling/",
-          "source": "TIRVOWIZ",
-          "title": "সিনেট শুনানিতে চীনে এআই চিপ পাচারের কথা স্বীকার করলেন এনভিডিয়ার হুয়াং"
-        },
-        {
-          "date": "2026-12-08T00:00:00+06:00",
-          "desc": "অ্যারিজোনায় টিএসএমসির বিশাল চিপ ক্যাম্পাসের ভিত্তিপ্রস্তর স্থাপন করা হয়েছে।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/tsmc-arizona-chip-campus-365-billion/",
-          "source": "TIRVOWIZ",
-          "title": "অ্যারিজোনায় টিএসএমসির ৩৬৫ বিলিয়ন ডলারের চিপ ক্যাম্পাসের ভিত্তিপ্রস্তর"
-        },
-        {
-          "date": "2026-12-08T00:00:00+06:00",
-          "desc": "দক্ষিণ কোরিয়া সাধারণ মানুষের জন্য সরকারি এআই সেবা চালু করছে।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/south-korea-public-ai-service-december-15/",
-          "source": "TIRVOWIZ",
-          "title": "১৫ ডিসেম্বর চালু হচ্ছে দক্ষিণ কোরিয়ার সরকারি এআই সেবা"
-        },
-        {
-          "date": "2026-12-08T00:00:00+06:00",
-          "desc": "যুক্তরাজ্যের সরকারি ব্যবস্থায় এআই পরীক্ষায় দেড় হাজারের কাছাকাছি নিরাপত্তা ত্রুটি পাওয়া গেছে।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/uk-ai-trial-1300-security-flaws/",
-          "source": "TIRVOWIZ",
-          "title": "এআই পরীক্ষায় যুক্তরাজ্যের সরকারি ব্যবস্থায় ১ হাজার ৩০০-এর বেশি নিরাপত্তা ত্রুটি শনাক্ত"
-        },
-        {
-          "date": "2026-12-05T00:00:00+06:00",
-          "desc": "বগুড়ায় বাংলাদেশ বিমানবাহিনীর ড্রোন কারখানার ভিত্তিপ্রস্তর স্থাপন করা হয়েছে।",
-          "img": "",
-          "link": "https://tirvowiz.com/article/drone-factory-laid/",
-          "source": "TIRVOWIZ",
-          "title": "বগুড়ায় বিমানবাহিনীর ড্রোন কারখানার ভিত্তিপ্রস্তর স্থাপন"
-        }
-      ],
-      "top": [
-        {
-          "date": "2026-12-27T11:30:00+06:00",
-          "desc": "চারটি প্রতিষ্ঠানের প্রধানকে সরানো নিয়ে প্রতিক্রিয়া জানিয়েছেন সংশ্লিষ্টরা।",
-          "img": "",
-          "link": "https://www.prothomalo.com/bangladesh/asmmaanjnkbhaabe-sraano-hlo-caar-prtisstthaaner-prdhaanke-prtikriyyaa",
-          "source": "প্রথম আলো",
-          "title": "‘অসম্মানজনকভাবে’ সরানো হলো চার প্রতিষ্ঠানের প্রধানকে, প্রতিক্রিয়া"
-        },
-        {
-          "date": "2026-12-27T10:48:00+06:00",
-          "desc": "বিভিন্ন জেলা থেকে নেতা-কর্মীরা গোপালগঞ্জে জড়ো হচ্ছেন বলে খবরে বলা হয়েছে।",
-          "img": "",
-          "link": "https://www.prothomalo.com/bangladesh/bibhinn-jelaa-theke-netaa-krmiiraa-jrro-hcchen-gopaalgnyje",
-          "source": "প্রথম আলো",
-          "title": "বিভিন্ন জেলা থেকে নেতা–কর্মীরা জড়ো হচ্ছেন গোপালগঞ্জে"
-        },
-        {
-          "date": "2026-12-27T05:48:00+06:00",
-          "desc": "বিজিবির গাড়িতে আগুনের ঘটনায় পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ রয়েছে।",
-          "img": "",
-          "link": "https://www.prothomalo.com/bangladesh/h26l88ftq9",
-          "source": "প্রথম আলো",
-          "title": "বিজিবির গাড়িতে আগুন, পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ"
-        },
-        {
-          "date": "2026-12-27T11:30:00+06:00",
-          "desc": "বেনাপোল-যশোর মহাসড়কে সেনাবাহিনীর চেকপোস্ট ও সাঁজোয়া যান নিয়ে টহল চলছে।",
-          "img": "",
-          "link": "https://www.bd-pratidin.com/national/2026/12/27/1344112",
-          "source": "বাংলাদেশ প্রতিদিন",
-          "title": "বেনাপোল-যশোর মহাসড়কে সেনাবাহিনীর চেকপোস্ট, সাঁজোয়া যান নিয়ে টহল"
-        },
-        {
-          "date": "2026-12-27T11:30:00+06:00",
-          "desc": "মধুমতি এক্সপ্রেস ট্রেন পাঁচ দিন বন্ধ থাকবে বলে জানানো হয়েছে।",
-          "img": "",
-          "link": "https://www.kalerkantho.com/online/national/2026/12/27/1785441",
-          "source": "কালের কণ্ঠ",
-          "title": "৫ দিন বন্ধ মধুমতি এক্সপ্রেস"
-        },
-        {
-          "date": "2026-12-27T03:48:00+06:00",
-          "desc": "শেখ হাসিনার দেশে ফেরার ঘোষণাকে ঘিরে সীমান্ত ও বিমানবন্দরে নিরাপত্তা জোরদার করা হয়েছে।",
-          "img": "",
-          "link": "https://www.kalerkantho.com/online/national/2026/12/27/1785392",
-          "source": "কালের কণ্ঠ",
-          "title": "হাসিনার দেশে ফেরার ঘোষণায় সীমান্ত ও বিমানবন্দরে কঠোর নিরাপত্তা"
-        },
-        {
-          "date": "2026-12-27T10:48:00+06:00",
-          "desc": "পদ্মা সেতু হয়ে দক্ষিণবঙ্গের সঙ্গে সড়ক যোগাযোগ বিচ্ছিন্ন হয়ে পড়েছে।",
-          "img": "",
-          "link": "https://samakal.com/bangladesh/article/390492/%E0%A6%AA%E0%A6%A6%E0%A7%8D%E0%A6%AE%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A3%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8",
-          "source": "সমকাল",
-          "title": "পদ্মা সেতু হয়ে দক্ষিণবঙ্গে সড়ক যোগাযোগ বিচ্ছিন্ন"
-        },
-        {
-          "date": "2026-12-27T11:00:00+06:00",
-          "desc": "শেখ হাসিনা দেশে ফিরলেই তাঁকে গ্রেপ্তারের দাবি জানিয়েছেন কেরি কেনেডি।",
-          "img": "",
-          "link": "https://www.dhakapost.com/national/508319",
-          "source": "ঢাকা পোস্ট",
-          "title": "শেখ হাসিনা বাংলাদেশের মাটিতে পা রাখলেই গ্রেপ্তারের দা‌বি কেরি কেনেডির"
-        },
-        {
-          "date": "2026-12-27T11:45:00+06:00",
-          "desc": "ঢাকায় পুলিশের অভিযানে ৪৮৫ জনকে গ্রেফতার করা হয়েছে।",
-          "img": "",
-          "link": "https://www.jagonews24.com/national/news/1194293",
-          "source": "জাগো নিউজ ২৪",
-          "title": "ঢাকায় পুলিশের অভিযানে গ্রেফতার ৪৮৫"
-        },
-        {
-          "date": "2026-12-27T11:00:00+06:00",
-          "desc": "বেনাপোলে চিফ প্রসিকিউটর বলেছেন, শেখ হাসিনা ঢুকলেই তাঁকে গ্রেফতার করা হবে।",
-          "img": "",
-          "link": "https://www.jagonews24.com/national/news/1194281",
-          "source": "জাগো নিউজ ২৪",
-          "title": "হাসিনা ঢুকলেই গ্রেফতার, ছাড় দেওয়ার সুযোগ নেই: বেনাপোলে চিফ প্রসিকিউটর"
+          "source": "dacnews24.com",
+          "date": "2026-12-26T00:00:00+06:00",
+          "desc": "মাত্র ৬.১ ওভারে লক্ষ্যে পৌঁছে জয় নিশ্চিত করেছে বাংলাদেশ অনূর্ধ্ব-১৭ দল।",
+          "img": ""
         }
       ]
     },
     "en": {
+      "top": [
+        {
+          "title": "Bangladesh Unrest Ahead Of Hasina's Return: BNP Workers Attacked, Vehicles Set Ablaze, 10 Killed, Over 400 Arrested",
+          "link": "https://www.thedailyjagran.com/world/news/bangladesh-unrest-ahead-of-hasinas-return-bnp-workers-attacked-vehicles-set-ablaze-10-killed-over-400-arrested-10341447",
+          "source": "thedailyjagran.com",
+          "date": "2026-12-27T00:06:00+05:30",
+          "desc": "Violence, arson and road blockades were reported across Bangladesh ahead of Sheikh Hasina's planned return.",
+          "img": ""
+        },
+        {
+          "title": "Tension reported across Bangladesh as Hasina stays firm on threat to return",
+          "link": "https://www.gujaratvarta.com/news/tension-reported-across-bangladesh-as-hasina-stays-firm-on-threat-to-return20261227081604/",
+          "source": "gujaratvarta.com",
+          "date": "2026-12-27T00:00:00+06:00",
+          "desc": "Law enforcement agencies were ordered into action amid sabotage, blockades and heightened border tension.",
+          "img": ""
+        },
+        {
+          "title": "One dead, BGB vehicles set ablaze, Padma Bridge traffic halted as Awami League violence hits Faridpur",
+          "link": "https://www.himachalpatrika.com/news/one-dead-bgb-vehicles-set-ablaze-padma-bridge-traffic-halted-as-awami-league-violence-hits-faridpur20261227115808/",
+          "source": "himachalpatrika.com",
+          "date": "2026-12-27T00:00:00+06:00",
+          "desc": "Violence in Faridpur's Bhanga left one young man dead and halted traffic to southern districts.",
+          "img": ""
+        },
+        {
+          "title": "Bangladesh Lockdown's First Day: 15,000 Rally in Faridpur, Highways Blocked and Buses to Dhaka Halted",
+          "link": "https://www.dailyworldtoday.live/articles/bangladesh-lockdown-clashes-faridpur-gopalganj-december-26-2026/",
+          "source": "dailyworldtoday.live",
+          "date": "2026-12-27T00:00:00+06:00",
+          "desc": "Supporters enforcing a 48-hour lockdown blocked highways and clashed with security personnel in several districts.",
+          "img": ""
+        },
+        {
+          "title": "Tension reported across Bangladesh as Hasina stays firm on threat to return",
+          "link": "http://www.OdishaPost.news/news/tension-reported-across-bangladesh-as-hasina-stays-firm-on-threat-to-return20261227081604/",
+          "source": "odishapost.news",
+          "date": "2026-12-27T12:31:08+06:00",
+          "desc": "Law enforcement was ordered into all-out action amid sabotage, blockades and heightened border tension.",
+          "img": ""
+        },
+        {
+          "date": "2026-12-27T00:52:20+00:00",
+          "desc": "Bangladesh deployed thousands of security forces after deadly protests led by Hasina supporters.",
+          "img": "",
+          "link": "https://nsnews24.com/bangladesh-beefs-up-security-after-8-killed-in-protests/",
+          "source": "nsnews24.com",
+          "title": "Bangladesh beefs up security after 8 killed in protests"
+        },
+        {
+          "date": "2026-12-27T09:10:00+06:00",
+          "desc": "A tense calm prevailed in Bhanga after violence that left one person dead.",
+          "img": "",
+          "link": "https://www.tbsnews.net/bangladesh/tension-grips-faridpurs-bhanga-after-al-violence-bnp-stages-protest-march-1643806",
+          "source": "The Business Standard",
+          "title": "Tension grips Faridpur’s Bhanga after AL violence, BNP stages protest march"
+        }
+      ],
+      "tech": [
+        {
+          "title": "2026 for AI in Bangladesh: The Year Hype Met Law, Telcos, and Crisis",
+          "link": "https://bangladeshai.space/articles/2026-in-ai-bangladesh-year-in-review/",
+          "source": "bangladeshai.space",
+          "date": "2026-12-24T00:00:00+06:00",
+          "desc": "A year-end review of AI policy, telco services and December's banking cyberattacks in Bangladesh.",
+          "img": ""
+        },
+        {
+          "title": "Bangladesh's banks shut online services after attacks the central bank calls AI-driven, with about Tk 54 crore taken",
+          "link": "https://seedcrypt.app/blog/bangladesh-banks-ai-driven-cyberattacks-14-institutions-54-crore-taka-online-banking",
+          "source": "seedcrypt.app",
+          "date": "2026-12-27T13:33:49+06:00",
+          "desc": "At least 34 banks suspended or restricted online services after attacks the central bank calls AI-driven.",
+          "img": ""
+        },
+        {
+          "title": "AI world: revolution or doomsday?",
+          "link": "https://www.tbsnews.net/features/big-picture/ai-world-revolution-or-doomsday-1642491",
+          "source": "tbsnews.net",
+          "date": "2026-12-27T13:33:49+06:00",
+          "desc": "The Business Standard examines AI risks after Bangladeshi banks restricted online banking following security alerts.",
+          "img": ""
+        },
+        {
+          "title": "World Bank approves US$378m for health preparedness and broadband in Bangladesh: what it means for investors",
+          "link": "https://bdinvest.org/insights/world-bank-378m-one-health-digital-broadband-bangladesh/",
+          "source": "bdinvest.org",
+          "date": "2026-12-24T12:31:08+06:00",
+          "desc": "The World Bank approved funding for broadband, digital services and health preparedness in Bangladesh.",
+          "img": ""
+        },
+        {
+          "date": "2026-12-27T00:00:00+06:00",
+          "desc": "Mobile operators can pay spectrum renewal fees in interest-free instalments if they meet investment conditions.",
+          "img": "",
+          "link": "https://www.ainewsbd.net/en/news/finance-division-interest-free-spectrum-renewal-investment-condition/",
+          "source": "AI Newsbd",
+          "title": "Finance Division agrees interest-free spectrum renewal, on condition of network investment"
+        },
+        {
+          "date": "2026-12-26T00:00:00+06:00",
+          "desc": "Organisers held back the main contest results for fresh judging in six to eight weeks.",
+          "img": "",
+          "link": "https://www.ainewsbd.net/en/news/ai-builders-congress-daffodil-idea-to-unicorn-results-on-hold/",
+          "source": "AI Newsbd",
+          "title": "AI Builders Congress puts ‘Idea to Unicorn’ results for 450 teams on hold"
+        },
+        {
+          "date": "2026-12-26T00:00:00+06:00",
+          "desc": "DPDC's website returned after the cyberattack, but customers still cannot log in to its apps.",
+          "img": "",
+          "link": "https://www.ainewsbd.net/en/news/dpdc-apps-down-since-cyberattack-twa-risk/",
+          "source": "AI Newsbd",
+          "title": "DPDC website back after nine days, but its apps still won't log in"
+        },
+        {
+          "date": "2026-12-25T00:00:00+06:00",
+          "desc": "Bangladeshi team Hopium placed first in AI at an emerging technologies olympiad in Hong Kong.",
+          "img": "",
+          "link": "https://www.ainewsbd.net/en/news/blockchain-ai-olympiad-bangladesh-2026-hopium-hong-kong/",
+          "source": "AI Newsbd",
+          "title": "Bangladesh's Hopium tops AI category in Hong Kong as Blockchain and AI Olympiad honours winners"
+        },
+        {
+          "date": "2026-12-25T00:00:00+06:00",
+          "desc": "Around Tk 54 crore was taken from four banks and one mobile financial service in recent cyberattacks.",
+          "img": "",
+          "link": "https://www.ainewsbd.net/en/news/cyberattack-bank-losses-54-crore-nrb-bank-21-crore/",
+          "source": "AI Newsbd",
+          "title": "Cyberattacks drained Tk 54 crore from five institutions, NRB Bank lost Tk 21 crore"
+        },
+        {
+          "date": "2026-12-24T00:00:00+06:00",
+          "desc": "Stakeholders were asked to submit written recommendations on the proposed Cyber Security Act.",
+          "img": "",
+          "link": "https://www.ainewsbd.net/en/news/cyber-law-written-proposals-december-31-law-minister/",
+          "source": "AI Newsbd",
+          "title": "Law minister seeks written proposals on cyber security law by 31 December"
+        },
+        {
+          "date": "2026-12-24T00:00:00+06:00",
+          "desc": "The Family Card database has faced about 25 million attack attempts since 6 December.",
+          "img": "",
+          "link": "https://www.ainewsbd.net/en/news/family-card-database-25-million-cyberattack-attempts/",
+          "source": "AI Newsbd",
+          "title": "Family Card database faced 25 million cyberattack attempts, minister says"
+        },
+        {
+          "date": "2026-12-24T00:00:00+06:00",
+          "desc": "The planned platform will offer portals for students, teachers and parents with AI-based assessment.",
+          "img": "",
+          "link": "https://www.ainewsbd.net/en/news/digital-learning-platform-40-million-students-ai-assessment/",
+          "source": "AI Newsbd",
+          "title": "Bangladesh plans AI-assisted learning platform for 40 million students"
+        }
+      ],
       "bd": [
+        {
+          "title": "Bangladesh Unrest Ahead Of Hasina's Return: BNP Workers Attacked, Vehicles Set Ablaze, 10 Killed, Over 400 Arrested",
+          "link": "https://www.thedailyjagran.com/world/news/bangladesh-unrest-ahead-of-hasinas-return-bnp-workers-attacked-vehicles-set-ablaze-10-killed-over-400-arrested-10341447",
+          "source": "thedailyjagran.com",
+          "date": "2026-12-27T00:06:00+05:30",
+          "desc": "Violence, arson and road blockades were reported across Bangladesh ahead of Sheikh Hasina's planned return.",
+          "img": ""
+        },
+        {
+          "title": "Tension reported across Bangladesh as Hasina stays firm on threat to return",
+          "link": "https://www.gujaratvarta.com/news/tension-reported-across-bangladesh-as-hasina-stays-firm-on-threat-to-return20261227081604/",
+          "source": "gujaratvarta.com",
+          "date": "2026-12-27T00:00:00+06:00",
+          "desc": "Law enforcement agencies were ordered into action amid sabotage, blockades and heightened border tension.",
+          "img": ""
+        },
+        {
+          "title": "One dead, BGB vehicles set ablaze, Padma Bridge traffic halted as Awami League violence hits Faridpur",
+          "link": "https://www.odishapost.news/news/one-dead-bgb-vehicles-set-ablaze-padma-bridge-traffic-halted-as-awami-league-violence-hits-faridpur20261227115808/",
+          "source": "odishapost.news",
+          "date": "2026-12-27T00:00:00+06:00",
+          "desc": "Violence in Faridpur's Bhanga left one young man dead and halted traffic to southern districts.",
+          "img": ""
+        },
+        {
+          "title": "Bangladesh Lockdown's First Day: 15,000 Rally in Faridpur, Highways Blocked and Buses to Dhaka Halted",
+          "link": "https://www.dailyworldtoday.live/articles/bangladesh-lockdown-clashes-faridpur-gopalganj-december-26-2026/",
+          "source": "dailyworldtoday.live",
+          "date": "2026-12-27T00:00:00+06:00",
+          "desc": "Supporters enforcing a 48-hour lockdown blocked highways and clashed with security personnel in several districts.",
+          "img": ""
+        },
         {
           "title": "Tension grips Faridpur’s Bhanga after AL violence, BNP stages protest march",
           "link": "https://www.tbsnews.net/bangladesh/tension-grips-faridpurs-bhanga-after-al-violence-bnp-stages-protest-march-1643806",
@@ -513,27 +726,11 @@
           "img": ""
         },
         {
-          "title": "Bangladesh Unrest Ahead Of Hasina's Return: BNP Workers Attacked, Vehicles Set Ablaze, 10 Killed, Over 400 Arrested",
-          "link": "https://www.thedailyjagran.com/world/news/bangladesh-unrest-ahead-of-hasinas-return-bnp-workers-attacked-vehicles-set-ablaze-10-killed-over-400-arrested-10341447",
-          "source": "thedailyjagran.com",
-          "date": "2026-12-27T00:06:00+05:30",
-          "desc": "Violence and transport disruption were reported across several districts.",
-          "img": ""
-        },
-        {
           "title": "Tension reported across Bangladesh as Hasina stays firm on threat to return",
           "link": "http://www.OdishaPost.news/news/tension-reported-across-bangladesh-as-hasina-stays-firm-on-threat-to-return20261227081604/",
           "source": "odishapost.news",
           "date": "2026-12-27T12:31:08+06:00",
           "desc": "Authorities stepped up action amid sabotage and highway blockades.",
-          "img": ""
-        },
-        {
-          "title": "Bangladesh Lockdown's First Day: 15,000 Rally in Faridpur, Highways Blocked and Buses to Dhaka Halted",
-          "link": "https://www.dailyworldtoday.live/articles/bangladesh-lockdown-clashes-faridpur-gopalganj-december-26-2026/",
-          "source": "dailyworldtoday.live",
-          "date": "2026-12-27T12:31:08+06:00",
-          "desc": "Highway blockades cut road links between Dhaka and southwestern districts.",
           "img": ""
         }
       ],
@@ -542,7 +739,7 @@
           "title": "Bangladesh in 2026: A year of breathing space, but not yet a breakthrough",
           "link": "https://www.tbsnews.net/thoughts/bangladesh-2026-year-breathing-space-not-yet-breakthrough-1643491",
           "source": "tbsnews.net",
-          "date": "2026-12-27T12:32:37+06:00",
+          "date": "2026-12-27T13:33:49+06:00",
           "desc": "Remittances and reserves improved in 2026, but growth, banking and revenue remain weak.",
           "img": ""
         },
@@ -551,15 +748,15 @@
           "link": "https://dossier.themuslim.company/article/private-investment-falls-to-decade-low-in-bangladesh/",
           "source": "dossier.themuslim.company",
           "date": "2026-12-25T09:48:00+06:00",
-          "desc": "Private investment fell to 21.53% of GDP, its lowest level in more than a decade.",
+          "desc": "Private investment fell to an estimated 21.53 percent of GDP, its lowest level in more than a decade.",
           "img": ""
         },
         {
           "title": "Is Bangladesh heading towards becoming an economic basket case again?",
           "link": "https://theeasttimes.com/world/is-bangladesh-heading-towards-becoming-an-economic-basket-case-again/1355/",
           "source": "theeasttimes.com",
-          "date": "2026-12-27T12:32:37+06:00",
-          "desc": "Banking stress, falling investment and rising poverty are weighing on the economy.",
+          "date": "2026-12-27T13:33:49+06:00",
+          "desc": "A banking crisis, falling investment and rising poverty are weighing on Bangladesh's economy.",
           "img": ""
         },
         {
@@ -675,15 +872,31 @@
           "link": "https://www.cricbuzz.com/cricket-news/141436/bcb-makes-fitness-tests-mandatory-for-england-test-series-selection-cricbuzzcom",
           "source": "cricbuzz.com",
           "date": "2026-12-26T12:54:26+00:00",
-          "desc": "National cricketers must pass fitness tests to be considered for the England Test series.",
+          "desc": "National cricketers must pass fitness tests to be considered for the two-Test series against England.",
+          "img": ""
+        },
+        {
+          "title": "Iqbal Emon turns hero as Bangladesh A reach semis with one-wicket win",
+          "link": "https://bangla.cricket/2026/12/26/iqbal-emon-turns-hero-as-bangladesh-a-reach-semis-with-one/",
+          "source": "bangla.cricket",
+          "date": "2026-12-26T02:32:35+00:00",
+          "desc": "Bangladesh A beat Afghanistan A by one wicket to reach the Asia Cup Rising Stars semifinals.",
           "img": ""
         },
         {
           "title": "Bangladesh kick off super four with thrilling 4-wicket win over Sri Lanka",
           "link": "https://www.bd-report.com/article/details/sports/bangladesh-kick-off-super-four-with-thrilling-4-wicket-win-over-sri-lanka",
           "source": "bd-report.com",
-          "date": "2026-12-27T12:32:37+06:00",
-          "desc": "Bangladesh beat Sri Lanka by four wickets with one ball to spare.",
+          "date": "2026-12-27T13:33:49+06:00",
+          "desc": "Bangladesh defeated Sri Lanka by four wickets with one ball to spare in the Asia Cup Super Four.",
+          "img": ""
+        },
+        {
+          "title": "BCB makes multiple fitness tests mandatory for England Test series selection",
+          "link": "https://www.crictips.ai/2026/12/26/bcb-makes-multiple-fitness-tests-mandatory-for-england-test-series-selection/",
+          "source": "crictips.ai",
+          "date": "2026-12-26T13:27:19+00:00",
+          "desc": "A two-stage fitness protocol will decide selection for the England Test series.",
           "img": ""
         },
         {
@@ -695,28 +908,12 @@
           "img": ""
         },
         {
-          "title": "BCB makes multiple fitness tests mandatory for England Test series selection",
-          "link": "https://www.crictips.ai/2026/12/26/bcb-makes-multiple-fitness-tests-mandatory-for-england-test-series-selection/",
-          "source": "crictips.ai",
-          "date": "2026-12-26T13:27:19+00:00",
-          "desc": "Players will undergo an initial test, a three-week camp and a final assessment.",
-          "img": ""
-        },
-        {
           "date": "2026-12-27T00:00:00+06:00",
           "desc": "Bangladesh will host Sri Lanka in an under-19 women's T20 series before the World Cup.",
           "img": "",
           "link": "https://cricket.bd/en/news/bangladesh-sri-lanka-u19-women-t20-series-world-cup-prep-2027",
           "source": "Cricket.bd",
           "title": "Bangladesh to host Sri Lanka in U-19 women's T20 series ahead of World Cup"
-        },
-        {
-          "date": "2026-12-26T02:32:35+00:00",
-          "desc": "Bangladesh A beat Afghanistan A by one wicket to reach the Asia Cup Rising Stars semifinals.",
-          "img": "",
-          "link": "https://bangla.cricket/2026/12/26/iqbal-emon-turns-hero-as-bangladesh-a-reach-semis-with-one/",
-          "source": "bangla.cricket",
-          "title": "Iqbal Emon turns hero as Bangladesh A reach semis with one-wicket win"
         },
         {
           "date": "2026-12-26T00:00:00+06:00",
@@ -766,148 +963,7 @@
           "source": "Cricket.bd",
           "title": "BCB to review Shakib's NOC requests in line with government directives"
         }
-      ],
-      "tech": [
-        {
-          "title": "2026 for AI in Bangladesh: The Year Hype Met Law, Telcos, and Crisis",
-          "link": "https://bangladeshai.space/articles/2026-in-ai-bangladesh-year-in-review/",
-          "source": "bangladeshai.space",
-          "date": "2026-12-24T12:31:08+06:00",
-          "desc": "A year-in-review of AI policy, telco services and cyber risks in Bangladesh during 2026.",
-          "img": ""
-        },
-        {
-          "title": "AI world: revolution or doomsday?",
-          "link": "https://www.tbsnews.net/features/big-picture/ai-world-revolution-or-doomsday-1642491",
-          "source": "tbsnews.net",
-          "date": "2026-12-27T12:32:37+06:00",
-          "desc": "At least 34 Bangladeshi banks restricted online banking after a central bank security alert.",
-          "img": ""
-        },
-        {
-          "title": "World Bank approves US$378m for health preparedness and broadband in Bangladesh: what it means for investors",
-          "link": "https://bdinvest.org/insights/world-bank-378m-one-health-digital-broadband-bangladesh/",
-          "source": "bdinvest.org",
-          "date": "2026-12-24T12:31:08+06:00",
-          "desc": "The World Bank approved funding for broadband, digital services and health preparedness in Bangladesh.",
-          "img": ""
-        },
-        {
-          "date": "2026-12-27T00:00:00+06:00",
-          "desc": "Mobile operators can pay spectrum renewal fees in interest-free instalments if they meet investment conditions.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/finance-division-interest-free-spectrum-renewal-investment-condition/",
-          "source": "AI Newsbd",
-          "title": "Finance Division agrees interest-free spectrum renewal, on condition of network investment"
-        },
-        {
-          "date": "2026-12-26T00:00:00+06:00",
-          "desc": "Organisers held back the main contest results for fresh judging in six to eight weeks.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/ai-builders-congress-daffodil-idea-to-unicorn-results-on-hold/",
-          "source": "AI Newsbd",
-          "title": "AI Builders Congress puts ‘Idea to Unicorn’ results for 450 teams on hold"
-        },
-        {
-          "date": "2026-12-26T00:00:00+06:00",
-          "desc": "DPDC's website returned after the cyberattack, but customers still cannot log in to its apps.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/dpdc-apps-down-since-cyberattack-twa-risk/",
-          "source": "AI Newsbd",
-          "title": "DPDC website back after nine days, but its apps still won't log in"
-        },
-        {
-          "date": "2026-12-25T00:00:00+06:00",
-          "desc": "Bangladeshi team Hopium placed first in AI at an emerging technologies olympiad in Hong Kong.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/blockchain-ai-olympiad-bangladesh-2026-hopium-hong-kong/",
-          "source": "AI Newsbd",
-          "title": "Bangladesh's Hopium tops AI category in Hong Kong as Blockchain and AI Olympiad honours winners"
-        },
-        {
-          "date": "2026-12-25T00:00:00+06:00",
-          "desc": "Around Tk 54 crore was taken from four banks and one mobile financial service in recent cyberattacks.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/cyberattack-bank-losses-54-crore-nrb-bank-21-crore/",
-          "source": "AI Newsbd",
-          "title": "Cyberattacks drained Tk 54 crore from five institutions, NRB Bank lost Tk 21 crore"
-        },
-        {
-          "date": "2026-12-24T00:00:00+06:00",
-          "desc": "Stakeholders were asked to submit written recommendations on the proposed Cyber Security Act.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/cyber-law-written-proposals-december-31-law-minister/",
-          "source": "AI Newsbd",
-          "title": "Law minister seeks written proposals on cyber security law by 31 December"
-        },
-        {
-          "date": "2026-12-24T00:00:00+06:00",
-          "desc": "The Family Card database has faced about 25 million attack attempts since 6 December.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/family-card-database-25-million-cyberattack-attempts/",
-          "source": "AI Newsbd",
-          "title": "Family Card database faced 25 million cyberattack attempts, minister says"
-        },
-        {
-          "date": "2026-12-24T00:00:00+06:00",
-          "desc": "The planned platform will offer portals for students, teachers and parents with AI-based assessment.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/digital-learning-platform-40-million-students-ai-assessment/",
-          "source": "AI Newsbd",
-          "title": "Bangladesh plans AI-assisted learning platform for 40 million students"
-        },
-        {
-          "date": "2026-12-23T00:00:00+06:00",
-          "desc": "The World Bank will lend $160 million to extend broadband and digital public services in Bangladesh.",
-          "img": "",
-          "link": "https://www.ainewsbd.net/en/news/world-bank-160-million-dstar-broadband-digital-services-ai-sandbox/",
-          "source": "AI Newsbd",
-          "title": "World Bank backs broadband, digital services and AI sandbox with $160m"
-        }
-      ],
-      "top": [
-        {
-          "title": "Bangladesh Unrest Ahead Of Hasina's Return: BNP Workers Attacked, Vehicles Set Ablaze, 10 Killed, Over 400 Arrested",
-          "link": "https://www.thedailyjagran.com/world/news/bangladesh-unrest-ahead-of-hasinas-return-bnp-workers-attacked-vehicles-set-ablaze-10-killed-over-400-arrested-10341447",
-          "source": "thedailyjagran.com",
-          "date": "2026-12-27T00:06:00+05:30",
-          "desc": "Violence, arson and road blockades were reported ahead of Sheikh Hasina's announced December 28 return.",
-          "img": ""
-        },
-        {
-          "title": "Tension reported across Bangladesh as Hasina stays firm on threat to return",
-          "link": "http://www.OdishaPost.news/news/tension-reported-across-bangladesh-as-hasina-stays-firm-on-threat-to-return20261227081604/",
-          "source": "odishapost.news",
-          "date": "2026-12-27T12:31:08+06:00",
-          "desc": "Law enforcement was ordered into all-out action amid sabotage, blockades and heightened border tension.",
-          "img": ""
-        },
-        {
-          "title": "Bangladesh Lockdown's First Day: 15,000 Rally in Faridpur, Highways Blocked and Buses to Dhaka Halted",
-          "link": "https://www.dailyworldtoday.live/articles/bangladesh-lockdown-clashes-faridpur-gopalganj-december-26-2026/",
-          "source": "dailyworldtoday.live",
-          "date": "2026-12-27T12:31:08+06:00",
-          "desc": "Supporters enforcing a 48-hour lockdown blocked highways and clashed with security personnel in several districts.",
-          "img": ""
-        },
-        {
-          "date": "2026-12-27T00:52:20+00:00",
-          "desc": "Bangladesh deployed thousands of security forces after deadly protests led by Hasina supporters.",
-          "img": "",
-          "link": "https://nsnews24.com/bangladesh-beefs-up-security-after-8-killed-in-protests/",
-          "source": "nsnews24.com",
-          "title": "Bangladesh beefs up security after 8 killed in protests"
-        },
-        {
-          "date": "2026-12-27T09:10:00+06:00",
-          "desc": "A tense calm prevailed in Bhanga after violence that left one person dead.",
-          "img": "",
-          "link": "https://www.tbsnews.net/bangladesh/tension-grips-faridpurs-bhanga-after-al-violence-bnp-stages-protest-march-1643806",
-          "source": "The Business Standard",
-          "title": "Tension grips Faridpur’s Bhanga after AL violence, BNP stages protest march"
-        }
       ]
     }
-  },
-  "updated": "2026-12-27T12:32:37+06:00"
+  }
 }

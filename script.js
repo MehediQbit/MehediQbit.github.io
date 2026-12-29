@@ -352,13 +352,19 @@
     var apply=function(data){
       if(!data||!data.feeds||!data.feeds[lang]) return null;
       var items=data.feeds[lang][newsTopic];
-      return (items&&items.length)?items:null;
+      return (items&&items.length)?{items:items,updated:data.updated||""}:null;
     };
     if(localNewsCache) return Promise.resolve(apply(localNewsCache));
     return fetchTimeout("news.json?h="+Math.floor(Date.now()/3600000),6000)
       .then(function(r){ if(!r.ok) throw new Error("local"); return r.json(); })
       .then(function(data){ localNewsCache=data; return apply(data); })
       .catch(function(){ return null; });
+  }
+  function newsDateLabel(value){
+    var d=value?new Date(value):new Date();
+    if(isNaN(d)) d=new Date();
+    return d.toLocaleString(lang==="bn"?"bn-BD":"en-GB",
+      {day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
   }
   function renderNews(){
     var g=document.getElementById("news-grid"); if(!g) return;
@@ -397,16 +403,31 @@
         if(rb2) rb2.addEventListener("click",function(){ loadNews(true); });
       }
     },12000);
-    fetchLocalNews().then(function(items){ return items||fetchNews(newsFeedUrl()); }).then(function(items){
-      if(myReq!==newsReq) return;
+    var shownLocal=false;
+    fetchLocalNews().then(function(local){
+      if(myReq!==newsReq) return null;
+      if(local&&local.items&&local.items.length){
+        // Show the saved headlines at once, but label them with their real
+        // saved date — never with the visitor's current time.
+        shownLocal=true;
+        newsItems=local.items; newsLoadedFor=key;
+        if(status) status.textContent=d.newsUpdated+": "+newsDateLabel(local.updated);
+        renderNews();
+      }
+      // Always try live Google News next; replace the saved list only if
+      // a live route actually answers. No hourly job or approval is needed.
+      return fetchNews(newsFeedUrl());
+    }).then(function(items){
+      if(myReq!==newsReq||!items||!items.length) return;
       clearTimeout(watchdog);
       newsItems=items; newsLoadedFor=key;
       try{ localStorage.setItem("mq-news-cache-v2-"+key,JSON.stringify(items.slice(0,18))); }catch(e){}
-      if(status) status.textContent=d.newsUpdated+": "+new Date().toLocaleTimeString(lang==="bn"?"bn-BD":"en-GB",{hour:"numeric",minute:"2-digit"});
+      if(status) status.textContent=d.newsUpdated+": "+newsDateLabel("");
       renderNews();
     }).catch(function(){
       if(myReq!==newsReq) return;
       clearTimeout(watchdog);
+      if(shownLocal) return; // dated saved headlines stay; do not blank them
       if(status) status.innerHTML=esc(d.newsError)+' <button type="button" class="filter-btn" id="newsRetry">'+esc(d.newsRetry)+'</button>';
       if(g) g.innerHTML=""; newsItems=[];
       var rb=document.getElementById("newsRetry");

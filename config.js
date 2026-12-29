@@ -81,6 +81,7 @@ en:{
   newsRetry:"Try again", newsRead:"Read preview", newsSource:"Publisher", newsExternal:"External publisher",
   newsFull:"Read the full story at the publisher", newsClose:"Close", newsShare:"Share", newsUpdated:"Updated",
   blogCredit:"Headlines via Google News. Copyright of each story stays with its publisher.",
+  noticeBtn:"Notice", loadMore:"Load more",
   share:"Share this site", linkCopied:"Link copied!", themeDark:"Dark mode", themeLight:"Light mode",
   searchPh:"Search projects…", filterAll:"All", filterLive:"Live", filterPractice:"Practice", noProjects:"No project matches that search.",
   faqNo:"07", faqTitle:"Common questions", faqSub:"Quick answers, honestly.",
@@ -130,6 +131,7 @@ bn:{
   newsRetry:"আবার চেষ্টা করুন", newsRead:"প্রিভিউ পড়ুন", newsSource:"প্রকাশক", newsExternal:"বাইরের প্রকাশক",
   newsFull:"মূল প্রকাশকের কাছে পুরো খবর পড়ুন", newsClose:"বন্ধ করুন", newsShare:"শেয়ার", newsUpdated:"হালনাগাদ",
   blogCredit:"শিরোনাম Google News-এর মাধ্যমে। প্রতিটি খবরের কপিরাইট তার প্রকাশকেরই।",
+  noticeBtn:"নোটিশ", loadMore:"আরও দেখুন",
   share:"সাইটটি শেয়ার করুন", linkCopied:"লিংক কপি হয়েছে!", themeDark:"ডার্ক মোড", themeLight:"লাইট মোড",
   searchPh:"প্রজেক্ট খুঁজুন…", filterAll:"সবগুলো", filterLive:"লাইভ", filterPractice:"অনুশীলন", noProjects:"এই খোঁজে কোনো প্রজেক্ট মেলেনি।",
   faqNo:"০৭", faqTitle:"সাধারণ প্রশ্ন", faqSub:"সংক্ষিপ্ত উত্তর, সৎভাবে।",
@@ -164,7 +166,7 @@ window.CONTENT = {
    bn:{t:"লক্ষ্য — আমার প্রথম Play Store অ্যাপ",d:"একটি কাজের অ্যাপ বানানো — সম্ভব হলে যেটিতে আমার হিসাববিজ্ঞানের জ্ঞান কাজে লাগবে — এবং নিজে Play Store-এ প্রকাশ করা।"}}
  ],
  projects:[
-  {icon:"fa-solid fa-user",color:"#0b6b5e",status:"live",link:"https://devmehedi.pro.bd/",
+  {icon:"fa-solid fa-user",img:"logo.png",color:"#0b6b5e",status:"live",link:"https://devmehedi.pro.bd/",
    en:{t:"Mehedi Hasan — Portfolio",d:"This website. A responsive portfolio with a language switch, honest skills and projects, and all my profiles in one place.",s:"HTML · CSS · JavaScript",l:"Live site"},
    bn:{t:"মেহেদী হাসান — পোর্টফোলিও",d:"এই ওয়েবসাইটটি। ভাষা বদলের সুবিধাসহ একটি রেসপন্সিভ পোর্টফোলিও, সৎ দক্ষতা ও প্রজেক্ট, আর আমার সব প্রোফাইল এক জায়গায়।",s:"HTML · CSS · JavaScript",l:"লাইভ সাইট"}}
  ],

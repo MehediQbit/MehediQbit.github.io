@@ -402,3 +402,17 @@ html[data-theme="dark"] ::selection{background:#0f766e;color:#fff}
   .faq-a{display:block!important}
   .reveal{opacity:1!important;transform:none!important}
 }
+
+/* 2026-12-29 fixes: clear project logo, load-more, reader notice toggle */
+.project-logo{width:64px;height:64px;border-radius:18px;object-fit:cover;display:block;
+  box-shadow:0 12px 22px -10px rgba(11,107,94,.55);border:2px solid rgba(11,107,94,.25);background:#0b1f1a}
+.load-more-wrap{display:flex;justify-content:center;margin-top:22px}
+.load-more-wrap .btn{min-width:200px;justify-content:center}
+#newsLoadMore[hidden]{display:none}
+.reader-notice{margin-top:22px;border-top:1px solid var(--line2);padding-top:16px}
+.reader-notice-btn{appearance:none;border:1px solid var(--line2);background:var(--card2);color:var(--muted);
+  font:inherit;font-size:14px;font-weight:700;padding:9px 16px;border-radius:999px;cursor:pointer;
+  display:inline-flex;gap:8px;align-items:center}
+.reader-notice-btn:hover{border-color:var(--teal);color:var(--teal-dark)}
+.reader-notice .blog-notice{margin-top:14px}
+.reader-notice .blog-notice[hidden]{display:none}
